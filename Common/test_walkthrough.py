@@ -1293,7 +1293,14 @@ def run_blender_tests(workdir):
                 timer_dt()
             moved = math.hypot(st.x - x0, st.y - y0)
             check(moved > 0.4, "holding W with timer ticks should walk (moved %.3f m)" % moved)
-            check(st.on_ground and st.z == 0.0, "walking stays on the ground")
+            # Blender BVH ray hits are single precision. Check contact separately
+            # from the height residual on the flat test plane (units: metres).
+            def assert_floor_contact(action):
+                print(f"[ground] {action}: grounded={st.on_ground}, z={st.z:.9g}")
+                check(st.on_ground, f"{action}: expected ground contact")
+                # At a 500 m ray origin, one float32 ULP is about 3.05e-5 m.
+                approx(st.z, 0.0, 1e-4, f"{action}: height above the test plane")
+            assert_floor_contact("walking")
             modal(Ev('W', 'RELEASE'))
 
             # --- mouse look delta (window-center relative) --------------------------------
@@ -1335,7 +1342,7 @@ def run_blender_tests(workdir):
             check(not st.on_ground and st.z > 0.05, "Space + timer ticks jumps (z=%.3f)" % st.z)
             for _ in range(75):
                 timer_dt()
-            check(st.on_ground and abs(st.z) < 1e-6, "jump lands back on the ground via modal ticks")
+            assert_floor_contact("jump landing")
             modal(Ev('R', 'PRESS')); modal(Ev('R', 'RELEASE'))
             check(st.spawn_index == 2 and close3((st.x, st.y), SPAWNS[2][1][:2], 1e-5)
                   and abs(wt.angle_delta(st.yaw, SPAWNS[2][2])) < 1e-6,
