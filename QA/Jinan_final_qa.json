@@ -1,0 +1,1172 @@
+{
+  "file": "SDU_Campuses/Shandong_University_Jinan_Center_Campus.blend",
+  "blender": "5.2.0 LTS",
+  "scene": "山东大学 · 济南中心校区",
+  "scene_props": {
+    "campus_name": "山东大学（济南中心校区）",
+    "campus_city": "济南 · 历城",
+    "walk_spawns": "[{\"name\": \"中心校区南门 · 入口\", \"pos\": [-21.2, -455.0, 0.0], \"yaw\": 0.0, \"pitch\": 4.0}, {\"name\": \"大成广场 · 校规石前\", \"pos\": [-44.0, -438.0, 0.0], \"yaw\": -18.0, \"pitch\": 3.0}, {\"name\": \"大成广场 · 中心水系\", \"pos\": [-37.5, -370.0, 0.0], \"yaw\": 0.0, \"pitch\": 2.0}, {\"name\": \"文理图书馆 · 南门\", \"pos\": [-19.5, -292.0, 0.0], \"yaw\": 0.0, \"pitch\": 12.0}, {\"name\": \"文渊林 · 法桐林\", \"pos\": [-126.0, -215.0, 0.0], \"yaw\": 100.0, \"pitch\": 6.0}, {\"name\": \"知新楼 · 前广场\", \"pos\": [-35.0, -5.0, 0.0], \"yaw\": 0.0, \"pitch\": 24.0}, {\"name\": \"邵逸夫科学馆 · 草坪\", \"pos\": [120.0, -124.0, 0.0], \"yaw\": 0.0, \"pitch\": 12.0}, {\"name\": \"体育场 · 田径场\", \"pos\": [-124.0, 92.0, 0.0], \"yaw\": 0.0, \"pitch\": 2.0}, {\"name\": \"体育馆 · 南入口\", \"pos\": [-7.0, 98.0, 0.0], \"yaw\": 0.0, \"pitch\": 14.0}, {\"name\": \"稷下广场 · 智泉\", \"pos\": [-236.0, 270.0, 0.0], \"yaw\": 180.0, \"pitch\": -2.0}, {\"name\": \"第一食堂 · 生活区\", \"pos\": [-200.0, -25.0, 0.0], \"yaw\": 0.0, \"pitch\": 4.0}, {\"name\": \"北门 · 北2门\", \"pos\": [-7.0, 300.0, 0.0], \"yaw\": 180.0, \"pitch\": 2.0}, {\"name\": \"西门 · 立德大道\", \"pos\": [-343.0, -158.0, 0.0], \"yaw\": 90.0, \"pitch\": 0.0}]",
+    "walk_default": 0,
+    "walk_collision_collection": "90_Collision",
+    "walk_collision_object": "COL_Collision",
+    "walk_eye_height": 1.7,
+    "campus_scale": "1 BU = 1 m · +X 东 +Y 北 +Z 上 · 地面 z=0",
+    "campus_data_license": "© OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright",
+    "campus_osm_boundary_way": 31734968,
+    "campus_osm_snapshot": "2026-12-16T06:57:05Z",
+    "campus_build_date": "2026-12-16",
+    "campus_note": "非测绘；普通建筑来自 OSM footprint，高度多为估算；地标为参考公开资料的风格化再创作。",
+    "walkthrough_installed": true,
+    "walkthrough_version": "1.0.0",
+    "walkthrough_script_sha256": "b9419f166b94ee59a2bf8ac116a55f06bf85fd0d94ede6dddab1eb699ba6de04"
+  },
+  "render": {
+    "engine": "BLENDER_EEVEE",
+    "resolution": [
+      1920,
+      1080,
+      100
+    ],
+    "world": "天空_济南_午后晴空"
+  },
+  "counts": {
+    "CAMERA": 8,
+    "LIGHT": 3,
+    "MESH": 147
+  },
+  "datablocks": {
+    "objects": 158,
+    "meshes": 147,
+    "materials": 66,
+    "collections": 27,
+    "images": 0,
+    "fonts": 0,
+    "texts": 4,
+    "node_groups": 4,
+    "actions": 0
+  },
+  "collections": [
+    {
+      "name": "03b_学生生活",
+      "objects": 20,
+      "polys": 54820,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "03a_教学科研",
+      "objects": 39,
+      "polys": 42644,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04a_知新楼",
+      "objects": 9,
+      "polys": 35668,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04c_正南门",
+      "objects": 6,
+      "polys": 13867,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04d_大成广场",
+      "objects": 4,
+      "polys": 11054,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04b_文理图书馆",
+      "objects": 7,
+      "polys": 9459,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04g_邵逸夫科学馆",
+      "objects": 4,
+      "polys": 8792,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04f_体育馆与体育场",
+      "objects": 5,
+      "polys": 8734,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "03c_服务设施",
+      "objects": 21,
+      "polys": 7945,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "06_设施与标识",
+      "objects": 5,
+      "polys": 6451,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04e_稷下广场",
+      "objects": 2,
+      "polys": 4346,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04i_北门与西门",
+      "objects": 4,
+      "polys": 4129,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "07_周边街区",
+      "objects": 1,
+      "polys": 3528,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04h_文渊林与雕塑",
+      "objects": 3,
+      "polys": 3365,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "90_Collision",
+      "objects": 1,
+      "polys": 1697,
+      "hide_render": true,
+      "hide_viewport": false
+    },
+    {
+      "name": "01_道路与铺装",
+      "objects": 3,
+      "polys": 1632,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "原型_法桐",
+      "objects": 1,
+      "polys": 683,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "原型_国槐",
+      "objects": 1,
+      "polys": 516,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "原型_晚樱",
+      "objects": 1,
+      "polys": 506,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "原型_银杏",
+      "objects": 1,
+      "polys": 488,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "02_绿地与水系",
+      "objects": 3,
+      "polys": 174,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "00_场地基底",
+      "objects": 2,
+      "polys": 78,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "03_建筑群_OSM",
+      "objects": 0,
+      "polys": 0,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04_地标精修",
+      "objects": 0,
+      "polys": 0,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "05_植被",
+      "objects": 4,
+      "polys": 0,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "08_光照与相机",
+      "objects": 11,
+      "polys": 0,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "91_树木原型",
+      "objects": 0,
+      "polys": 0,
+      "hide_render": true,
+      "hide_viewport": true
+    }
+  ],
+  "geometry": {
+    "total_tris": 402449,
+    "total_polys": 220576,
+    "total_verts": 746644,
+    "renderable_tris": 399805,
+    "renderable_polys": 218879,
+    "mesh_objects": 147,
+    "bad_nonfinite_bbox": 0,
+    "bbox_min": [
+      -3000.0,
+      -3000.0,
+      -0.15
+    ],
+    "bbox_max": [
+      3000.0,
+      3000.0,
+      139.1
+    ],
+    "bbox_dims": [
+      6000.0,
+      6000.0,
+      139.25
+    ]
+  },
+  "largest_meshes": [
+    {
+      "name": "地标_知新楼A座_主塔_钟楼_139m",
+      "tris": 22696,
+      "polys": 11230,
+      "verts": 45156,
+      "hide_render": false,
+      "collections": [
+        "04a_知新楼"
+      ],
+      "dims": [
+        39.43,
+        43.99,
+        139.1
+      ]
+    },
+    {
+      "name": "建筑_1551438613_知新楼B区",
+      "tris": 18068,
+      "polys": 9047,
+      "verts": 36162,
+      "hide_render": false,
+      "collections": [
+        "04a_知新楼"
+      ],
+      "dims": [
+        111.41,
+        39.45,
+        54.22
+      ]
+    },
+    {
+      "name": "建筑_1551438612_知新楼C区",
+      "tris": 12855,
+      "polys": 6440,
+      "verts": 25735,
+      "hide_render": false,
+      "collections": [
+        "04a_知新楼"
+      ],
+      "dims": [
+        128.49,
+        29.45,
+        36.72
+      ]
+    },
+    {
+      "name": "建筑_162817949_18号宿舍楼、大学生活动中心",
+      "tris": 11612,
+      "polys": 5807,
+      "verts": 23226,
+      "hide_render": false,
+      "collections": [
+        "03b_学生生活"
+      ],
+      "dims": [
+        83.98,
+        102.64,
+        22.22
+      ]
+    },
+    {
+      "name": "建筑_162814939_山东大学食堂",
+      "tris": 10959,
+      "polys": 5497,
+      "verts": 21953,
+      "hide_render": false,
+      "collections": [
+        "03b_学生生活"
+      ],
+      "dims": [
+        135.35,
+        74.79,
+        25.32
+      ]
+    },
+    {
+      "name": "建筑_1551438611_知新楼C区",
+      "tris": 10568,
+      "polys": 5295,
+      "verts": 21158,
+      "hide_render": false,
+      "collections": [
+        "04a_知新楼"
+      ],
+      "dims": [
+        48.54,
+        38.85,
+        54.22
+      ]
+    },
+    {
+      "name": "建筑_162814943_邵逸夫科学馆",
+      "tris": 10391,
+      "polys": 5225,
+      "verts": 20841,
+      "hide_render": false,
+      "collections": [
+        "04g_邵逸夫科学馆"
+      ],
+      "dims": [
+        101.04,
+        59.48,
+        22.22
+      ]
+    },
+    {
+      "name": "建筑_162818102_山东大学体育馆_刀片立面",
+      "tris": 8438,
+      "polys": 4302,
+      "verts": 17042,
+      "hide_render": false,
+      "collections": [
+        "04f_体育馆与体育场"
+      ],
+      "dims": [
+        104.79,
+        146.65,
+        28.44
+      ]
+    },
+    {
+      "name": "地标_大成广场_校规石题刻",
+      "tris": 6656,
+      "polys": 4991,
+      "verts": 6660,
+      "hide_render": false,
+      "collections": [
+        "04d_大成广场"
+      ],
+      "dims": [
+        5.57,
+        0.4,
+        0.1
+      ]
+    },
+    {
+      "name": "建筑_1268635322_新一代半导体研发中心",
+      "tris": 5896,
+      "polys": 2957,
+      "verts": 11810,
+      "hide_render": false,
+      "collections": [
+        "03a_教学科研"
+      ],
+      "dims": [
+        93.97,
+        33.7,
+        22.22
+      ]
+    },
+    {
+      "name": "建筑_160895866_11号学生公寓",
+      "tris": 5832,
+      "polys": 2917,
+      "verts": 11666,
+      "hide_render": false,
+      "collections": [
+        "03b_学生生活"
+      ],
+      "dims": [
+        77.01,
+        29.93,
+        22.22
+      ]
+    },
+    {
+      "name": "周边街区_448栋校外建筑_低模",
+      "tris": 5740,
+      "polys": 3528,
+      "verts": 12796,
+      "hide_render": false,
+      "collections": [
+        "07_周边街区"
+      ],
+      "dims": [
+        1440.18,
+        1765.05,
+        32.0
+      ]
+    },
+    {
+      "name": "建筑_344009636_16号学生公寓",
+      "tris": 5670,
+      "polys": 2834,
+      "verts": 11338,
+      "hide_render": false,
+      "collections": [
+        "03b_学生生活"
+      ],
+      "dims": [
+        81.74,
+        21.5,
+        22.22
+      ]
+    },
+    {
+      "name": "建筑_1551438619_山东大学图书馆",
+      "tris": 5626,
+      "polys": 2827,
+      "verts": 11280,
+      "hide_render": false,
+      "collections": [
+        "04b_文理图书馆"
+      ],
+      "dims": [
+        81.92,
+        19.33,
+        27.22
+      ]
+    },
+    {
+      "name": "建筑_160895846_5号学生公寓",
+      "tris": 5538,
+      "polys": 2768,
+      "verts": 11074,
+      "hide_render": false,
+      "collections": [
+        "03b_学生生活"
+      ],
+      "dims": [
+        79.59,
+        19.03,
+        22.22
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "COL_碰撞体",
+      "users": 1
+    },
+    {
+      "name": "塑胶跑道",
+      "users": 1
+    },
+    {
+      "name": "墙_米黄",
+      "users": 18
+    },
+    {
+      "name": "屋顶_浅",
+      "users": 25
+    },
+    {
+      "name": "屋顶_灰",
+      "users": 92
+    },
+    {
+      "name": "屋顶_设备",
+      "users": 90
+    },
+    {
+      "name": "山大红",
+      "users": 7
+    },
+    {
+      "name": "旗_红",
+      "users": 1
+    },
+    {
+      "name": "旗_黄",
+      "users": 1
+    },
+    {
+      "name": "标线_白",
+      "users": 2
+    },
+    {
+      "name": "树叶_国槐",
+      "users": 1
+    },
+    {
+      "name": "树叶_晚樱",
+      "users": 1
+    },
+    {
+      "name": "树叶_晚樱_浅",
+      "users": 1
+    },
+    {
+      "name": "树叶_法桐",
+      "users": 1
+    },
+    {
+      "name": "树叶_法桐_浅",
+      "users": 1
+    },
+    {
+      "name": "树叶_银杏",
+      "users": 1
+    },
+    {
+      "name": "树叶_银杏_绿",
+      "users": 1
+    },
+    {
+      "name": "树干",
+      "users": 4
+    },
+    {
+      "name": "校外_地面",
+      "users": 1
+    },
+    {
+      "name": "校外_墙",
+      "users": 1
+    },
+    {
+      "name": "校外_墙2",
+      "users": 1
+    },
+    {
+      "name": "校外_墙3",
+      "users": 1
+    },
+    {
+      "name": "校外_屋顶",
+      "users": 1
+    },
+    {
+      "name": "水_喷泉",
+      "users": 3
+    },
+    {
+      "name": "水_蓝绿",
+      "users": 2
+    },
+    {
+      "name": "沥青",
+      "users": 1
+    },
+    {
+      "name": "沥青_校外",
+      "users": 1
+    },
+    {
+      "name": "浅灰金属",
+      "users": 93
+    },
+    {
+      "name": "深灰合金",
+      "users": 3
+    },
+    {
+      "name": "灯_暖",
+      "users": 4
+    },
+    {
+      "name": "玻璃_天",
+      "users": 5
+    },
+    {
+      "name": "玻璃_暖",
+      "users": 3
+    },
+    {
+      "name": "玻璃_深",
+      "users": 91
+    },
+    {
+      "name": "玻璃_蓝灰",
+      "users": 94
+    },
+    {
+      "name": "球场_红",
+      "users": 1
+    },
+    {
+      "name": "球场_蓝",
+      "users": 2
+    },
+    {
+      "name": "白色金属",
+      "users": 24
+    },
+    {
+      "name": "石材_基座",
+      "users": 93
+    },
+    {
+      "name": "石材_暖灰",
+      "users": 5
+    },
+    {
+      "name": "石材_浅灰",
+      "users": 104
+    },
+    {
+      "name": "石材_白",
+      "users": 89
+    },
+    {
+      "name": "石材_米白",
+      "users": 11
+    },
+    {
+      "name": "砖_暖",
+      "users": 6
+    },
+    {
+      "name": "砖_米",
+      "users": 9
+    },
+    {
+      "name": "窗框_深灰",
+      "users": 34
+    },
+    {
+      "name": "窗框_白",
+      "users": 30
+    },
+    {
+      "name": "窗框_铝",
+      "users": 53
+    },
+    {
+      "name": "花境",
+      "users": 1
+    },
+    {
+      "name": "花境_金",
+      "users": 1
+    },
+    {
+      "name": "草坪",
+      "users": 2
+    },
+    {
+      "name": "草坪_深",
+      "users": 1
+    },
+    {
+      "name": "草坪_黄",
+      "users": 2
+    },
+    {
+      "name": "设备_百叶",
+      "users": 91
+    },
+    {
+      "name": "路缘石",
+      "users": 1
+    },
+    {
+      "name": "运动场草",
+      "users": 1
+    },
+    {
+      "name": "运动场草_浅",
+      "users": 1
+    },
+    {
+      "name": "金属_灰",
+      "users": 26
+    },
+    {
+      "name": "铜_暗",
+      "users": 4
+    },
+    {
+      "name": "铜_金",
+      "users": 21
+    },
+    {
+      "name": "铜_青铜",
+      "users": 3
+    },
+    {
+      "name": "铺装_广场",
+      "users": 2
+    },
+    {
+      "name": "铺装_步道",
+      "users": 4
+    },
+    {
+      "name": "铺装_浅",
+      "users": 4
+    },
+    {
+      "name": "铺装_深",
+      "users": 3
+    },
+    {
+      "name": "铺装_轴线",
+      "users": 4
+    },
+    {
+      "name": "雕塑_不锈钢",
+      "users": 1
+    }
+  ],
+  "images": [],
+  "external_images_unpacked": [],
+  "fonts": [],
+  "external_fonts_unpacked": [],
+  "libraries": [],
+  "cameras": [
+    {
+      "name": "CAM_01_overview_校园航拍总览",
+      "type": "PERSP",
+      "lens": 36.0,
+      "location": [
+        540.0,
+        -960.0,
+        710.0
+      ]
+    },
+    {
+      "name": "CAM_02_hero_知新楼",
+      "type": "PERSP",
+      "lens": 30.0,
+      "location": [
+        48.0,
+        -262.0,
+        52.0
+      ]
+    },
+    {
+      "name": "CAM_03_图书馆_大成广场",
+      "type": "PERSP",
+      "lens": 42.0,
+      "location": [
+        -115.0,
+        -392.0,
+        55.0
+      ]
+    },
+    {
+      "name": "CAM_04_ground_大成广场人视",
+      "type": "PERSP",
+      "lens": 21.0,
+      "location": [
+        -21.0,
+        -432.0,
+        1.75
+      ]
+    },
+    {
+      "name": "CAM_05_文渊林_法桐隧道",
+      "type": "PERSP",
+      "lens": 21.0,
+      "location": [
+        -128.0,
+        -163.0,
+        2.2
+      ]
+    },
+    {
+      "name": "CAM_06_体育场与体育馆",
+      "type": "PERSP",
+      "lens": 32.0,
+      "location": [
+        110.0,
+        60.0,
+        120.0
+      ]
+    },
+    {
+      "name": "CAM_07_稷下广场",
+      "type": "PERSP",
+      "lens": 30.0,
+      "location": [
+        -178.0,
+        320.0,
+        58.0
+      ]
+    },
+    {
+      "name": "CAM_08_邵逸夫科学馆",
+      "type": "PERSP",
+      "lens": 30.0,
+      "location": [
+        258.0,
+        -160.0,
+        48.0
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "name": "LIGHT_大面积补光",
+      "type": "AREA",
+      "energy": 60.0
+    },
+    {
+      "name": "LIGHT_太阳_西南向暖光",
+      "type": "SUN",
+      "energy": 11.0
+    },
+    {
+      "name": "LIGHT_文渊林_林下补光",
+      "type": "POINT",
+      "energy": 2600.0
+    }
+  ],
+  "texts": [
+    {
+      "name": "sdu_walkthrough.py",
+      "chars": 103922
+    },
+    {
+      "name": "使用漫游说明.txt",
+      "chars": 6212
+    },
+    {
+      "name": "开始阅读 · README",
+      "chars": 763
+    },
+    {
+      "name": "数据来源与许可 · SOURCES",
+      "chars": 670
+    }
+  ],
+  "collision": {
+    "object": "COL_Collision",
+    "found": true,
+    "tris": 2644,
+    "verts": 6038,
+    "hide_render": true,
+    "hide_viewport": true,
+    "collections": [
+      "90_Collision"
+    ],
+    "bbox_z": [
+      0.0,
+      139.1
+    ]
+  },
+  "spawn_checks": [
+    {
+      "i": 0,
+      "name": "中心校区南门 · 入口",
+      "pos": [
+        -21.2,
+        -455.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 1,
+      "name": "大成广场 · 校规石前",
+      "pos": [
+        -44.0,
+        -438.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 2,
+      "name": "大成广场 · 中心水系",
+      "pos": [
+        -37.5,
+        -370.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 3,
+      "name": "文理图书馆 · 南门",
+      "pos": [
+        -19.5,
+        -292.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 4,
+      "name": "文渊林 · 法桐林",
+      "pos": [
+        -126.0,
+        -215.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 5,
+      "name": "知新楼 · 前广场",
+      "pos": [
+        -35.0,
+        -5.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 6,
+      "name": "邵逸夫科学馆 · 草坪",
+      "pos": [
+        120.0,
+        -124.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 7,
+      "name": "体育场 · 田径场",
+      "pos": [
+        -124.0,
+        92.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 8,
+      "name": "体育馆 · 南入口",
+      "pos": [
+        -7.0,
+        98.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 9,
+      "name": "稷下广场 · 智泉",
+      "pos": [
+        -236.0,
+        270.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 10,
+      "name": "第一食堂 · 生活区",
+      "pos": [
+        -200.0,
+        -25.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 11,
+      "name": "北门 · 北2门",
+      "pos": [
+        -7.0,
+        300.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 12,
+      "name": "西门 · 立德大道",
+      "pos": [
+        -343.0,
+        -158.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    }
+  ],
+  "spawns_count": 13,
+  "spawns": [
+    {
+      "name": "中心校区南门 · 入口",
+      "pos": [
+        -21.2,
+        -455.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "pitch": 4.0
+    },
+    {
+      "name": "大成广场 · 校规石前",
+      "pos": [
+        -44.0,
+        -438.0,
+        0.0
+      ],
+      "yaw": -18.0,
+      "pitch": 3.0
+    },
+    {
+      "name": "大成广场 · 中心水系",
+      "pos": [
+        -37.5,
+        -370.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "pitch": 2.0
+    },
+    {
+      "name": "文理图书馆 · 南门",
+      "pos": [
+        -19.5,
+        -292.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "pitch": 12.0
+    },
+    {
+      "name": "文渊林 · 法桐林",
+      "pos": [
+        -126.0,
+        -215.0,
+        0.0
+      ],
+      "yaw": 100.0,
+      "pitch": 6.0
+    },
+    {
+      "name": "知新楼 · 前广场",
+      "pos": [
+        -35.0,
+        -5.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "pitch": 24.0
+    },
+    {
+      "name": "邵逸夫科学馆 · 草坪",
+      "pos": [
+        120.0,
+        -124.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "pitch": 12.0
+    },
+    {
+      "name": "体育场 · 田径场",
+      "pos": [
+        -124.0,
+        92.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "pitch": 2.0
+    },
+    {
+      "name": "体育馆 · 南入口",
+      "pos": [
+        -7.0,
+        98.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "pitch": 14.0
+    },
+    {
+      "name": "稷下广场 · 智泉",
+      "pos": [
+        -236.0,
+        270.0,
+        0.0
+      ],
+      "yaw": 180.0,
+      "pitch": -2.0
+    },
+    {
+      "name": "第一食堂 · 生活区",
+      "pos": [
+        -200.0,
+        -25.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "pitch": 4.0
+    },
+    {
+      "name": "北门 · 北2门",
+      "pos": [
+        -7.0,
+        300.0,
+        0.0
+      ],
+      "yaw": 180.0,
+      "pitch": 2.0
+    },
+    {
+      "name": "西门 · 立德大道",
+      "pos": [
+        -343.0,
+        -158.0,
+        0.0
+      ],
+      "yaw": 90.0,
+      "pitch": 0.0
+    }
+  ],
+  "timestamp": "2026-12-16 15:31:49"
+}

@@ -1,0 +1,146 @@
+{
+  "generated_at": "2026-12-16 15:56:11",
+  "walkthrough_version": "1.0.0",
+  "walkthrough_sha256": "b9419f166b94ee59a2bf8ac116a55f06bf85fd0d94ede6dddab1eb699ba6de04",
+  "campuses": {
+    "Qingdao": {
+      "file": "Shandong_University_Qingdao_Campus.blend",
+      "bytes": 9150942,
+      "sha256": "ba014d52e7e78161e49f0e52213c004f8e33fe3e9bce07ee726f4fbf3414ac53",
+      "objects": {
+        "CAMERA": 10,
+        "LIGHT": 2,
+        "MESH": 113
+      },
+      "materials": 91,
+      "collections": 28,
+      "total_tris": 499912,
+      "renderable_tris": 497578,
+      "mesh_objects": 113,
+      "cameras": 10,
+      "spawns": 16,
+      "spawns_ok": 16,
+      "collision": {
+        "object": "COL_Collision",
+        "tris": 2334,
+        "verts": 5356,
+        "bbox_z": [
+          0.0,
+          71.3
+        ]
+      },
+      "external_images_unpacked": [],
+      "external_fonts_unpacked": [],
+      "text_blocks": [
+        "sdu_walkthrough.py",
+        "使用漫游说明.txt",
+        "开始阅读 · README",
+        "数据来源与许可 · SOURCES"
+      ],
+      "walkthrough_installed": true,
+      "autoexec_operator_registered": true,
+      "spawns_ring_clearance_ok": 16
+    },
+    "Jinan_Center": {
+      "file": "Shandong_University_Jinan_Center_Campus.blend",
+      "bytes": 6528903,
+      "sha256": "1f1db97ad72c8138e6a41914d940a4803fac0d81586910e6b7435a049b932cb2",
+      "objects": {
+        "CAMERA": 8,
+        "LIGHT": 3,
+        "MESH": 147
+      },
+      "materials": 66,
+      "collections": 27,
+      "total_tris": 402449,
+      "renderable_tris": 399805,
+      "mesh_objects": 147,
+      "cameras": 8,
+      "spawns": 13,
+      "spawns_ok": 13,
+      "collision": {
+        "object": "COL_Collision",
+        "tris": 2644,
+        "verts": 6038,
+        "bbox_z": [
+          0.0,
+          139.1
+        ]
+      },
+      "external_images_unpacked": [],
+      "external_fonts_unpacked": [],
+      "text_blocks": [
+        "sdu_walkthrough.py",
+        "使用漫游说明.txt",
+        "开始阅读 · README",
+        "数据来源与许可 · SOURCES"
+      ],
+      "walkthrough_installed": true,
+      "autoexec_operator_registered": true,
+      "spawns_ring_clearance_ok": 13
+    }
+  },
+  "verification": {
+    "decode": "headless reopen fine",
+    "walkthrough_tests": "Common/run_tests.sh exit0: pure 22 + Blender 12 + modal glue + injection/autoexec",
+    "spawn_ring_clearance": "all 16 Qingdao + 13 Jinan spawns: 0.325 m ring (8 points + center) downward ray hits only z=0 ground"
+  },
+  "films": {
+    "manifest": "film/qa/final_qa.json",
+    "README": "film/README.md",
+    "version": "v2 anti-flicker (64 TAA samples; 2026-12-17)",
+    "deliverables": {
+      "qingdao": {
+        "file": "SDU_Qingdao_Campus_Film_1080p.mp4",
+        "bytes": 105058677,
+        "sha256": "d7b0b1e66aa54f8d1e839b404575e6536ec6afdea2b01008fc4c26db6698cd1a"
+      },
+      "jinan": {
+        "file": "SDU_Jinan_Campus_Film_1080p.mp4",
+        "bytes": 94875919,
+        "sha256": "8e0ba7de99bf61af937a310ced90c16ef80766938820993515b27881ffc06c07"
+      }
+    },
+    "note": "Two independent 45.0s campus films, v2 anti-flicker (64 TAA samples). Original scores; no FPV. Diagnosis + old/new close-up: film/qa/flicker_diagnosis.md / flicker_12spp_vs_64spp.jpg. Exact hashes in SHA256SUMS.txt."
+  },
+  "viewer_3d": {
+    "standalone": "SDU_Campus_3D_Viewer.html",
+    "sha256": "eb6b9665eb842d6556af2f1018ac48c06a6e74c5b80e5044e5fef258b16e599c",
+    "launcher": "打开3D校园查看器.command",
+    "models": {
+      "qingdao": "3D_Viewer/models/Shandong_University_Qingdao_Campus.glb",
+      "jinan": "3D_Viewer/models/Shandong_University_Jinan_Center_Campus.glb"
+    },
+    "qa_report": "3D_Viewer/qa/qa_report.json",
+    "lead_rerun": "local HTTP 64/64 pass; standalone file:// 20/20 pass; console/page errors 0; external requests 0",
+    "README": "3D_Viewer/README.md"
+  },
+  "updated_at": "2026-12-17 13:28:12",
+  "viewer_3d_sjtu": {
+    "standalone": "SJTU_Minhang_Campus_3D_Viewer.html",
+    "bytes": 39297303,
+    "sha256": "ece505c2be7701b3bdaba9c73b9adf40954d68214ca4921f7b2b4a5f7c8226f4",
+    "launcher": "打开交大3D查看器.command",
+    "glb": "3D_Viewer/models/SJTU_Minhang_Campus_Diorama.glb",
+    "glb_sha256": "c976360d788dc118cf3d2fe7f6174ab426e67b33393e368e912baf4393238fc0",
+    "qa": "3D_Viewer/sjtu/qa/qa_report.json",
+    "qa_result": "standalone file:// 43/43; local HTTP 25/25; 9/9 presets; console/page errors 0",
+    "note": "Separate bonus viewer for SJTU miniature diorama (not 1BU=1m; artistic); SDU viewer files byte-unchanged."
+  },
+  "bilibili_cover": {
+    "primary_4x3": "SDU_Qingdao_Jinan_Cover_4x3_2400x1800.jpg",
+    "dimensions": [
+      2400,
+      1800
+    ],
+    "ratio": "4:3",
+    "bytes": 1130168,
+    "sha256": "4e4ec7e380bd659f95b483c473b831b3a0387d4a8c76340ed14377050a4a92bc",
+    "png_sha256": "d4312c8d4fb7a67067b430b1961e08e5657639d9642f6382908186e9474e0452",
+    "optional_16x9": "SDU_Qingdao_Jinan_Cover_16x9_2400x1350.jpg",
+    "optional_16x9_sha256": "6a5d06e4c34e9d66b06d62987f6cec0a7421af21b929814dd430eb2b956bb75a",
+    "README": "poster/README.md",
+    "source": "poster/cover.html",
+    "note": "Bilibili 4:3 cover, 2400x1800, sRGB, 1.13MB; optional 16:9 safe-band companion. Only a cover; no video produced in this step."
+  }
+}

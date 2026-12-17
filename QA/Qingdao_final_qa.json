@@ -1,0 +1,1357 @@
+{
+  "file": "SDU_Campuses/Shandong_University_Qingdao_Campus.blend",
+  "blender": "5.2.0 LTS",
+  "scene": "山东大学 · 青岛校区",
+  "scene_props": {
+    "campus_name": "山东大学（青岛校区）",
+    "campus_city": "青岛 · 即墨",
+    "walk_spawns": "[{\"name\": \"正门（西门）· 两座石塔题字前\", \"pos\": [-196.0, 64.5, 0.0], \"yaw\": 90.0, \"pitch\": 7.0}, {\"name\": \"育贤广场 · 中轴喷泉西侧\", \"pos\": [-117.5, 64.5, 0.0], \"yaw\": 90.0, \"pitch\": 9.0}, {\"name\": \"育贤广场 · 春花坛与校训石\", \"pos\": [-124.0, 41.5, 0.0], \"yaw\": 58.0, \"pitch\": 12.0}, {\"name\": \"图书馆西南草坪 · 仰拍红瓦与采光顶\", \"pos\": [87.0, -10.0, 0.0], \"yaw\": 52.0, \"pitch\": 17.0}, {\"name\": \"会文广场 · 喷泉雕塑与春花坛\", \"pos\": [399.0, 44.0, 0.0], \"yaw\": 66.0, \"pitch\": 5.0}, {\"name\": \"校友广场 · 南望博物馆鼎形白墙\", \"pos\": [26.0, -594.0, 0.0], \"yaw\": 33.0, \"pitch\": 16.0}, {\"name\": \"综合体育馆东北侧开敞地 · 碧波帆影\", \"pos\": [-55.0, -655.0, 0.0], \"yaw\": -145.0, \"pitch\": 14.0}, {\"name\": \"华岗苑—振声苑之间 · 林荫道\", \"pos\": [-25.5, -220.5, 0.0], \"yaw\": 180.0, \"pitch\": 6.0}, {\"name\": \"华岗苑 · 围合内院\", \"pos\": [-25.5, -150.0, 0.0], \"yaw\": 0.0, \"pitch\": 4.0}, {\"name\": \"振声苑 · 围合内院\", \"pos\": [-25.5, -350.0, 0.0], \"yaw\": 0.0, \"pitch\": 4.0}, {\"name\": \"凤凰居1号楼 · 红瓦院落\", \"pos\": [250.0, -702.0, 0.0], \"yaw\": -90.0, \"pitch\": 10.0}, {\"name\": \"曦园餐厅 · 生活区主街\", \"pos\": [470.0, -748.0, 0.0], \"yaw\": 0.0, \"pitch\": 6.0}, {\"name\": \"生命科学学院 · 科研内街\", \"pos\": [247.5, -232.0, 0.0], \"yaw\": 180.0, \"pitch\": 11.0}, {\"name\": \"东门 · 会文广场东端西望主轴\", \"pos\": [585.0, 59.0, 0.0], \"yaw\": -90.0, \"pitch\": 4.0}, {\"name\": \"北门 · 远北历史转译门塔\", \"pos\": [82.0, 1222.0, 0.0], \"yaw\": 0.0, \"pitch\": 9.0}, {\"name\": \"北区 · 景观湖西南岸\", \"pos\": [-80.0, 1085.0, 0.0], \"yaw\": 35.0, \"pitch\": 2.0}]",
+    "walk_default": 0,
+    "walk_collision_collection": "90_Collision",
+    "walk_collision_object": "COL_Collision",
+    "walk_eye_height": 1.7,
+    "campus_scale": "1 BU = 1 m · +X 东 +Y 北 +Z 上 · 地面 z=0",
+    "campus_data_license": "© OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright",
+    "campus_osm_boundary_way": 548364981,
+    "campus_osm_snapshot": "2026-12-16 (campus_data.json 预处理快照)",
+    "campus_build_date": "2026-12-16",
+    "campus_note": "非测绘；51 栋 OSM 建筑轮廓为定位底图（高度多为估算），图书馆/博物馆/体育馆/振声苑/华岗苑/凤凰居屋顶等为据公开资料或设计推演的再创作。",
+    "walkthrough_installed": true,
+    "walkthrough_version": "1.0.0",
+    "walkthrough_script_sha256": "b9419f166b94ee59a2bf8ac116a55f06bf85fd0d94ede6dddab1eb699ba6de04"
+  },
+  "render": {
+    "engine": "BLENDER_EEVEE",
+    "resolution": [
+      1920,
+      1080,
+      100
+    ],
+    "world": "天空_青岛_海滨晴空"
+  },
+  "counts": {
+    "CAMERA": 10,
+    "LIGHT": 2,
+    "MESH": 113
+  },
+  "datablocks": {
+    "objects": 125,
+    "meshes": 113,
+    "materials": 91,
+    "collections": 28,
+    "images": 0,
+    "fonts": 0,
+    "texts": 4,
+    "node_groups": 7,
+    "actions": 0
+  },
+  "collections": [
+    {
+      "name": "04g_凤凰居与生活区",
+      "objects": 15,
+      "polys": 103667,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "03a_教学科研",
+      "objects": 15,
+      "polys": 36918,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04f_华岗苑与振声苑",
+      "objects": 12,
+      "polys": 35206,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04a_图书馆",
+      "objects": 4,
+      "polys": 24293,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04h_东门南门北门",
+      "objects": 8,
+      "polys": 11119,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04d_正门与育贤广场",
+      "objects": 6,
+      "polys": 10110,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04c_综合体育馆",
+      "objects": 2,
+      "polys": 9706,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04b_博物馆",
+      "objects": 3,
+      "polys": 8909,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04e_会文广场",
+      "objects": 3,
+      "polys": 7172,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "06_设施与标识",
+      "objects": 2,
+      "polys": 4908,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "03c_服务设施",
+      "objects": 15,
+      "polys": 4641,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "01_道路与铺装",
+      "objects": 7,
+      "polys": 3729,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "90_Collision",
+      "objects": 1,
+      "polys": 1511,
+      "hide_render": true,
+      "hide_viewport": true
+    },
+    {
+      "name": "原型_法桐",
+      "objects": 1,
+      "polys": 683,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "原型_玉兰",
+      "objects": 1,
+      "polys": 592,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "原型_国槐",
+      "objects": 1,
+      "polys": 516,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "原型_晚樱",
+      "objects": 1,
+      "polys": 506,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "原型_银杏",
+      "objects": 1,
+      "polys": 488,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "原型_连翘",
+      "objects": 1,
+      "polys": 480,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "原型_松柏",
+      "objects": 1,
+      "polys": 408,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "02_绿地与水系",
+      "objects": 3,
+      "polys": 311,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "00_场地基底",
+      "objects": 3,
+      "polys": 44,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "03_建筑群_OSM",
+      "objects": 0,
+      "polys": 0,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "03b_学生生活",
+      "objects": 0,
+      "polys": 0,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "04_地标精修",
+      "objects": 0,
+      "polys": 0,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "05_植被",
+      "objects": 7,
+      "polys": 0,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "08_光照与相机",
+      "objects": 12,
+      "polys": 0,
+      "hide_render": false,
+      "hide_viewport": false
+    },
+    {
+      "name": "91_树木原型",
+      "objects": 0,
+      "polys": 0,
+      "hide_render": true,
+      "hide_viewport": true
+    }
+  ],
+  "geometry": {
+    "total_tris": 499912,
+    "total_polys": 265917,
+    "total_verts": 961716,
+    "renderable_tris": 497578,
+    "renderable_polys": 264406,
+    "mesh_objects": 113,
+    "bad_nonfinite_bbox": 0,
+    "bbox_min": [
+      -3200.0,
+      -3400.0,
+      -0.16
+    ],
+    "bbox_max": [
+      4200.0,
+      3600.0,
+      74.2
+    ],
+    "bbox_dims": [
+      7400.0,
+      7000.0,
+      74.36
+    ]
+  },
+  "largest_meshes": [
+    {
+      "name": "建筑_凤凰居专家公寓北区宿舍_红陶瓦坡屋顶",
+      "tris": 105060,
+      "polys": 52605,
+      "verts": 210270,
+      "hide_render": false,
+      "collections": [
+        "04g_凤凰居与生活区"
+      ],
+      "dims": [
+        805.64,
+        2303.1,
+        7.87
+      ]
+    },
+    {
+      "name": "地标_图书馆_石材立面与红陶瓦采光顶",
+      "tris": 37282,
+      "polys": 18536,
+      "verts": 74354,
+      "hide_render": false,
+      "collections": [
+        "04a_图书馆"
+      ],
+      "dims": [
+        95.05,
+        104.8,
+        74.2
+      ]
+    },
+    {
+      "name": "建筑_振声苑_四翼红陶瓦坡屋顶",
+      "tris": 23056,
+      "polys": 11540,
+      "verts": 46136,
+      "hide_render": false,
+      "collections": [
+        "04f_华岗苑与振声苑"
+      ],
+      "dims": [
+        124.31,
+        140.31,
+        7.27
+      ]
+    },
+    {
+      "name": "建筑_华岗苑_四翼红陶瓦坡屋顶",
+      "tris": 22256,
+      "polys": 11140,
+      "verts": 44536,
+      "hide_render": false,
+      "collections": [
+        "04f_华岗苑与振声苑"
+      ],
+      "dims": [
+        127.81,
+        127.31,
+        7.27
+      ]
+    },
+    {
+      "name": "建筑_868015916_信息科学与工程学院",
+      "tris": 14380,
+      "polys": 7205,
+      "verts": 28790,
+      "hide_render": false,
+      "collections": [
+        "03a_教学科研"
+      ],
+      "dims": [
+        63.85,
+        143.05,
+        27.62
+      ]
+    },
+    {
+      "name": "地标_综合体育馆_碧波帆影月形屋盖",
+      "tris": 13656,
+      "polys": 7062,
+      "verts": 27780,
+      "hide_render": false,
+      "collections": [
+        "04c_综合体育馆"
+      ],
+      "dims": [
+        114.66,
+        162.26,
+        35.75
+      ]
+    },
+    {
+      "name": "建筑_868015918_计算机科学与技术学院",
+      "tris": 11808,
+      "polys": 5917,
+      "verts": 23642,
+      "hide_render": false,
+      "collections": [
+        "03a_教学科研"
+      ],
+      "dims": [
+        125.37,
+        56.09,
+        27.62
+      ]
+    },
+    {
+      "name": "建筑_868015914_创新创业中心",
+      "tris": 11700,
+      "polys": 5871,
+      "verts": 23442,
+      "hide_render": false,
+      "collections": [
+        "03a_教学科研"
+      ],
+      "dims": [
+        95.47,
+        114.41,
+        26.62
+      ]
+    },
+    {
+      "name": "建筑_970257678_凤凰居9号楼",
+      "tris": 11682,
+      "polys": 5848,
+      "verts": 23378,
+      "hide_render": false,
+      "collections": [
+        "04g_凤凰居与生活区"
+      ],
+      "dims": [
+        86.02,
+        88.64,
+        18.8
+      ]
+    },
+    {
+      "name": "建筑_970257680_凤凰居6号楼",
+      "tris": 11622,
+      "polys": 5818,
+      "verts": 23258,
+      "hide_render": false,
+      "collections": [
+        "04g_凤凰居与生活区"
+      ],
+      "dims": [
+        85.93,
+        88.56,
+        18.8
+      ]
+    },
+    {
+      "name": "建筑_970257677_凤凰居5号楼",
+      "tris": 11612,
+      "polys": 5813,
+      "verts": 23238,
+      "hide_render": false,
+      "collections": [
+        "04g_凤凰居与生活区"
+      ],
+      "dims": [
+        85.97,
+        88.51,
+        18.8
+      ]
+    },
+    {
+      "name": "建筑_970257679_凤凰居2号楼",
+      "tris": 11612,
+      "polys": 5813,
+      "verts": 23238,
+      "hide_render": false,
+      "collections": [
+        "04g_凤凰居与生活区"
+      ],
+      "dims": [
+        85.99,
+        88.54,
+        18.8
+      ]
+    },
+    {
+      "name": "建筑_970257681_凤凰居10号楼",
+      "tris": 11582,
+      "polys": 5798,
+      "verts": 23178,
+      "hide_render": false,
+      "collections": [
+        "04g_凤凰居与生活区"
+      ],
+      "dims": [
+        85.82,
+        88.7,
+        18.8
+      ]
+    },
+    {
+      "name": "建筑_970257676_凤凰居1号楼",
+      "tris": 11572,
+      "polys": 5793,
+      "verts": 23158,
+      "hide_render": false,
+      "collections": [
+        "04g_凤凰居与生活区"
+      ],
+      "dims": [
+        85.92,
+        88.35,
+        18.8
+      ]
+    },
+    {
+      "name": "建筑_970257667_海洋研究院",
+      "tris": 8924,
+      "polys": 4473,
+      "verts": 17870,
+      "hide_render": false,
+      "collections": [
+        "03a_教学科研"
+      ],
+      "dims": [
+        123.4,
+        49.82,
+        23.72
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "COL_碰撞体",
+      "users": 1
+    },
+    {
+      "name": "博物馆白",
+      "users": 1
+    },
+    {
+      "name": "塑胶跑道",
+      "users": 2
+    },
+    {
+      "name": "天窗蓝",
+      "users": 3
+    },
+    {
+      "name": "屋顶_浅",
+      "users": 6
+    },
+    {
+      "name": "屋顶_灰",
+      "users": 50
+    },
+    {
+      "name": "屋顶_设备",
+      "users": 32
+    },
+    {
+      "name": "帆白",
+      "users": 1
+    },
+    {
+      "name": "帆缝",
+      "users": 1
+    },
+    {
+      "name": "帆肋",
+      "users": 2
+    },
+    {
+      "name": "帆银",
+      "users": 1
+    },
+    {
+      "name": "旗_红",
+      "users": 2
+    },
+    {
+      "name": "暖灰_墙",
+      "users": 5
+    },
+    {
+      "name": "木_暖",
+      "users": 4
+    },
+    {
+      "name": "树叶_国槐",
+      "users": 1
+    },
+    {
+      "name": "树叶_国槐_春",
+      "users": 1
+    },
+    {
+      "name": "树叶_新绿",
+      "users": 1
+    },
+    {
+      "name": "树叶_松",
+      "users": 1
+    },
+    {
+      "name": "树叶_松_浅",
+      "users": 1
+    },
+    {
+      "name": "树叶_法桐",
+      "users": 1
+    },
+    {
+      "name": "树叶_法桐_浅",
+      "users": 1
+    },
+    {
+      "name": "树叶_玉兰",
+      "users": 1
+    },
+    {
+      "name": "树叶_银杏",
+      "users": 1
+    },
+    {
+      "name": "树叶_银杏_绿",
+      "users": 1
+    },
+    {
+      "name": "树干",
+      "users": 6
+    },
+    {
+      "name": "校外_地面",
+      "users": 1
+    },
+    {
+      "name": "水_喷泉",
+      "users": 3
+    },
+    {
+      "name": "水_蓝绿",
+      "users": 5
+    },
+    {
+      "name": "沥青",
+      "users": 1
+    },
+    {
+      "name": "沥青_校外",
+      "users": 1
+    },
+    {
+      "name": "浅灰_墙",
+      "users": 10
+    },
+    {
+      "name": "浅灰金属",
+      "users": 53
+    },
+    {
+      "name": "海_蓝",
+      "users": 1
+    },
+    {
+      "name": "深灰合金",
+      "users": 1
+    },
+    {
+      "name": "灯_暖",
+      "users": 5
+    },
+    {
+      "name": "灰瓦",
+      "users": 1
+    },
+    {
+      "name": "灰瓦_脊",
+      "users": 2
+    },
+    {
+      "name": "玻璃_深",
+      "users": 57
+    },
+    {
+      "name": "玻璃_深蓝",
+      "users": 1
+    },
+    {
+      "name": "玻璃_美术馆天窗",
+      "users": 1
+    },
+    {
+      "name": "玻璃_蓝幕",
+      "users": 7
+    },
+    {
+      "name": "玻璃_蓝灰",
+      "users": 30
+    },
+    {
+      "name": "玻璃_青",
+      "users": 19
+    },
+    {
+      "name": "球场_红",
+      "users": 2
+    },
+    {
+      "name": "球场_绿",
+      "users": 2
+    },
+    {
+      "name": "球场_蓝",
+      "users": 2
+    },
+    {
+      "name": "白色金属",
+      "users": 13
+    },
+    {
+      "name": "石材_基座",
+      "users": 54
+    },
+    {
+      "name": "石材_基座深",
+      "users": 8
+    },
+    {
+      "name": "石材_暖灰",
+      "users": 1
+    },
+    {
+      "name": "石材_浅灰",
+      "users": 57
+    },
+    {
+      "name": "石材_米白清",
+      "users": 6
+    },
+    {
+      "name": "石材_线脚",
+      "users": 52
+    },
+    {
+      "name": "石材_馆暖",
+      "users": 19
+    },
+    {
+      "name": "石材_馆白",
+      "users": 17
+    },
+    {
+      "name": "窗框_深灰",
+      "users": 20
+    },
+    {
+      "name": "窗框_白",
+      "users": 13
+    },
+    {
+      "name": "窗框_铝",
+      "users": 34
+    },
+    {
+      "name": "米白_墙",
+      "users": 8
+    },
+    {
+      "name": "红陶瓦",
+      "users": 4
+    },
+    {
+      "name": "红陶瓦_亮",
+      "users": 4
+    },
+    {
+      "name": "红陶瓦_脊",
+      "users": 3
+    },
+    {
+      "name": "红陶瓦_阴",
+      "users": 1
+    },
+    {
+      "name": "花_樱浅",
+      "users": 3
+    },
+    {
+      "name": "花_樱粉",
+      "users": 5
+    },
+    {
+      "name": "花_玉兰",
+      "users": 5
+    },
+    {
+      "name": "花_紫",
+      "users": 4
+    },
+    {
+      "name": "花_红",
+      "users": 1
+    },
+    {
+      "name": "花_连翘",
+      "users": 5
+    },
+    {
+      "name": "花_黄",
+      "users": 1
+    },
+    {
+      "name": "草地_亮",
+      "users": 1
+    },
+    {
+      "name": "草坪",
+      "users": 1
+    },
+    {
+      "name": "草坪_新绿",
+      "users": 5
+    },
+    {
+      "name": "草坪_深",
+      "users": 1
+    },
+    {
+      "name": "设备_百叶",
+      "users": 42
+    },
+    {
+      "name": "路缘石",
+      "users": 1
+    },
+    {
+      "name": "运动场草",
+      "users": 2
+    },
+    {
+      "name": "金属_灰",
+      "users": 10
+    },
+    {
+      "name": "铜_金",
+      "users": 15
+    },
+    {
+      "name": "铜_青绿",
+      "users": 8
+    },
+    {
+      "name": "铜板_亮",
+      "users": 3
+    },
+    {
+      "name": "铜板_暗",
+      "users": 2
+    },
+    {
+      "name": "铜板_竹简",
+      "users": 2
+    },
+    {
+      "name": "铺装_暖灰",
+      "users": 5
+    },
+    {
+      "name": "铺装_步道",
+      "users": 3
+    },
+    {
+      "name": "铺装_浅",
+      "users": 7
+    },
+    {
+      "name": "铺装_浅蓝灰",
+      "users": 5
+    },
+    {
+      "name": "铺装_深",
+      "users": 2
+    },
+    {
+      "name": "铺装_深蓝灰",
+      "users": 1
+    },
+    {
+      "name": "铺装_米石",
+      "users": 9
+    },
+    {
+      "name": "陶土_墙",
+      "users": 2
+    }
+  ],
+  "images": [],
+  "external_images_unpacked": [],
+  "fonts": [],
+  "external_fonts_unpacked": [],
+  "libraries": [],
+  "cameras": [
+    {
+      "name": "CAM_01_overview_校园航拍总览",
+      "type": "PERSP",
+      "lens": 29.0,
+      "location": [
+        540.0,
+        -1335.0,
+        760.0
+      ]
+    },
+    {
+      "name": "CAM_02_hero_图书馆_红瓦石材采光顶",
+      "type": "PERSP",
+      "lens": 36.0,
+      "location": [
+        -26.0,
+        -92.0,
+        68.0
+      ]
+    },
+    {
+      "name": "CAM_03_博物馆_鼎形白墙蓝幕铜板",
+      "type": "PERSP",
+      "lens": 31.0,
+      "location": [
+        18.0,
+        -645.0,
+        20.5
+      ]
+    },
+    {
+      "name": "CAM_04_体育馆_碧波帆影月形屋盖",
+      "type": "PERSP",
+      "lens": 29.0,
+      "location": [
+        32.0,
+        -618.0,
+        44.0
+      ]
+    },
+    {
+      "name": "CAM_05_ground_西门育贤广场轴线",
+      "type": "PERSP",
+      "lens": 25.0,
+      "location": [
+        -215.0,
+        64.5,
+        1.9
+      ]
+    },
+    {
+      "name": "CAM_06_ground_育贤广场东望图书馆",
+      "type": "PERSP",
+      "lens": 27.0,
+      "location": [
+        -142.0,
+        63.5,
+        1.8
+      ]
+    },
+    {
+      "name": "CAM_07_会文广场_双楼对置",
+      "type": "PERSP",
+      "lens": 30.0,
+      "location": [
+        318.0,
+        57.5,
+        21.0
+      ]
+    },
+    {
+      "name": "CAM_08_华岗苑振声苑_红瓦院落",
+      "type": "PERSP",
+      "lens": 36.0,
+      "location": [
+        -156.0,
+        -25.0,
+        64.0
+      ]
+    },
+    {
+      "name": "CAM_09_凤凰居_红瓦生活区",
+      "type": "PERSP",
+      "lens": 33.0,
+      "location": [
+        110.0,
+        -548.0,
+        62.0
+      ]
+    },
+    {
+      "name": "CAM_10_体育馆_帆影与碧波前广场",
+      "type": "PERSP",
+      "lens": 25.0,
+      "location": [
+        -192.0,
+        -792.0,
+        12.5
+      ]
+    }
+  ],
+  "lights": [
+    {
+      "name": "LIGHT_大面积天光补光",
+      "type": "AREA",
+      "energy": 58.0
+    },
+    {
+      "name": "LIGHT_太阳_西南向清朗日光",
+      "type": "SUN",
+      "energy": 9.6
+    }
+  ],
+  "texts": [
+    {
+      "name": "sdu_walkthrough.py",
+      "chars": 103922
+    },
+    {
+      "name": "使用漫游说明.txt",
+      "chars": 6447
+    },
+    {
+      "name": "开始阅读 · README",
+      "chars": 1029
+    },
+    {
+      "name": "数据来源与许可 · SOURCES",
+      "chars": 624
+    }
+  ],
+  "collision": {
+    "object": "COL_Collision",
+    "found": true,
+    "tris": 2334,
+    "verts": 5356,
+    "hide_render": true,
+    "hide_viewport": true,
+    "collections": [
+      "90_Collision"
+    ],
+    "bbox_z": [
+      0.0,
+      71.3
+    ]
+  },
+  "spawn_checks": [
+    {
+      "i": 0,
+      "name": "正门（西门）· 两座石塔题字前",
+      "pos": [
+        -196.0,
+        64.5,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 1,
+      "name": "育贤广场 · 中轴喷泉西侧",
+      "pos": [
+        -117.5,
+        64.5,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 2,
+      "name": "育贤广场 · 春花坛与校训石",
+      "pos": [
+        -124.0,
+        41.5,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 3,
+      "name": "图书馆西南草坪 · 仰拍红瓦与采光顶",
+      "pos": [
+        87.0,
+        -10.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 4,
+      "name": "会文广场 · 喷泉雕塑与春花坛",
+      "pos": [
+        399.0,
+        44.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 5,
+      "name": "校友广场 · 南望博物馆鼎形白墙",
+      "pos": [
+        26.0,
+        -594.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 6,
+      "name": "综合体育馆东北侧开敞地 · 碧波帆影",
+      "pos": [
+        -55.0,
+        -655.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 7,
+      "name": "华岗苑—振声苑之间 · 林荫道",
+      "pos": [
+        -25.5,
+        -220.5,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 8,
+      "name": "华岗苑 · 围合内院",
+      "pos": [
+        -25.5,
+        -150.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 9,
+      "name": "振声苑 · 围合内院",
+      "pos": [
+        -25.5,
+        -350.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 10,
+      "name": "凤凰居1号楼 · 红瓦院落",
+      "pos": [
+        250.0,
+        -702.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 11,
+      "name": "曦园餐厅 · 生活区主街",
+      "pos": [
+        470.0,
+        -748.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 12,
+      "name": "生命科学学院 · 科研内街",
+      "pos": [
+        247.5,
+        -232.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 13,
+      "name": "东门 · 会文广场东端西望主轴",
+      "pos": [
+        585.0,
+        59.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 14,
+      "name": "北门 · 远北历史转译门塔",
+      "pos": [
+        82.0,
+        1222.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    },
+    {
+      "i": 15,
+      "name": "北区 · 景观湖西南岸",
+      "pos": [
+        -80.0,
+        1085.0,
+        0.0
+      ],
+      "ground_z": 0.0,
+      "ok": true
+    }
+  ],
+  "spawns_count": 16,
+  "spawns": [
+    {
+      "name": "正门（西门）· 两座石塔题字前",
+      "pos": [
+        -196.0,
+        64.5,
+        0.0
+      ],
+      "yaw": 90.0,
+      "pitch": 7.0
+    },
+    {
+      "name": "育贤广场 · 中轴喷泉西侧",
+      "pos": [
+        -117.5,
+        64.5,
+        0.0
+      ],
+      "yaw": 90.0,
+      "pitch": 9.0
+    },
+    {
+      "name": "育贤广场 · 春花坛与校训石",
+      "pos": [
+        -124.0,
+        41.5,
+        0.0
+      ],
+      "yaw": 58.0,
+      "pitch": 12.0
+    },
+    {
+      "name": "图书馆西南草坪 · 仰拍红瓦与采光顶",
+      "pos": [
+        87.0,
+        -10.0,
+        0.0
+      ],
+      "yaw": 52.0,
+      "pitch": 17.0
+    },
+    {
+      "name": "会文广场 · 喷泉雕塑与春花坛",
+      "pos": [
+        399.0,
+        44.0,
+        0.0
+      ],
+      "yaw": 66.0,
+      "pitch": 5.0
+    },
+    {
+      "name": "校友广场 · 南望博物馆鼎形白墙",
+      "pos": [
+        26.0,
+        -594.0,
+        0.0
+      ],
+      "yaw": 33.0,
+      "pitch": 16.0
+    },
+    {
+      "name": "综合体育馆东北侧开敞地 · 碧波帆影",
+      "pos": [
+        -55.0,
+        -655.0,
+        0.0
+      ],
+      "yaw": -145.0,
+      "pitch": 14.0
+    },
+    {
+      "name": "华岗苑—振声苑之间 · 林荫道",
+      "pos": [
+        -25.5,
+        -220.5,
+        0.0
+      ],
+      "yaw": 180.0,
+      "pitch": 6.0
+    },
+    {
+      "name": "华岗苑 · 围合内院",
+      "pos": [
+        -25.5,
+        -150.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "pitch": 4.0
+    },
+    {
+      "name": "振声苑 · 围合内院",
+      "pos": [
+        -25.5,
+        -350.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "pitch": 4.0
+    },
+    {
+      "name": "凤凰居1号楼 · 红瓦院落",
+      "pos": [
+        250.0,
+        -702.0,
+        0.0
+      ],
+      "yaw": -90.0,
+      "pitch": 10.0
+    },
+    {
+      "name": "曦园餐厅 · 生活区主街",
+      "pos": [
+        470.0,
+        -748.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "pitch": 6.0
+    },
+    {
+      "name": "生命科学学院 · 科研内街",
+      "pos": [
+        247.5,
+        -232.0,
+        0.0
+      ],
+      "yaw": 180.0,
+      "pitch": 11.0
+    },
+    {
+      "name": "东门 · 会文广场东端西望主轴",
+      "pos": [
+        585.0,
+        59.0,
+        0.0
+      ],
+      "yaw": -90.0,
+      "pitch": 4.0
+    },
+    {
+      "name": "北门 · 远北历史转译门塔",
+      "pos": [
+        82.0,
+        1222.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "pitch": 9.0
+    },
+    {
+      "name": "北区 · 景观湖西南岸",
+      "pos": [
+        -80.0,
+        1085.0,
+        0.0
+      ],
+      "yaw": 35.0,
+      "pitch": 2.0
+    }
+  ],
+  "timestamp": "2026-12-16 15:50:22"
+}

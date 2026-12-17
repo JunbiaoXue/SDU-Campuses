@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-12-17 09:44:12",
+  "format": "glTF 2.0 binary (.glb), Y-up, 1 unit = 1 m, exported from original source .blend via Blender 5.2 glTF I/O",
+  "coordinate_note": "Blender Z-up → glTF Y-up; the web viewer applies x,z,-y to Blender camera presets",
+  "files": {
+    "Qingdao": {
+      "file": "3D_Viewer/models/Shandong_University_Qingdao_Campus.glb",
+      "label": "白天青岛校区",
+      "bytes": 26900688,
+      "sha256": "5a48102aa1603edb6b5215baa7f0b2e1cd3d061e7a692f2417b4758b69eab1c5",
+      "gltf_version": "2.0",
+      "generator": "Khronos glTF Blender I/O v5.2.39",
+      "nodes": 3263,
+      "mesh_definitions": 105,
+      "materials": 90,
+      "images": 0,
+      "textures": 0,
+      "extensionsUsed": [
+        "KHR_materials_emissive_strength"
+      ],
+      "triangles_all_instances": 2344836,
+      "triangles_base_scene_nodes": 493752,
+      "triangle_meshes_referenced_by_nodes": 3256,
+      "geometry_notes": "All visible geometry exported with export_apply=True and export_gn_mesh=True; Geometry Nodes tree instances become individual glTF nodes referencing shared prototype meshes. COL_Collision, render helpers and cameras/lights excluded."
+    },
+    "Jinan": {
+      "file": "3D_Viewer/models/Shandong_University_Jinan_Center_Campus.glb",
+      "label": "济南中心校区",
+      "bytes": 20680008,
+      "sha256": "483d2cf99d2c13c3d93d376ec0ad676ef64ba82e7a78711622b8845dc18ff1e5",
+      "gltf_version": "2.0",
+      "generator": "Khronos glTF Blender I/O v5.2.39",
+      "nodes": 959,
+      "mesh_definitions": 142,
+      "materials": 65,
+      "images": 0,
+      "textures": 0,
+      "extensionsUsed": [
+        "KHR_materials_emissive_strength"
+      ],
+      "triangles_all_instances": 919753,
+      "triangles_base_scene_nodes": 397499,
+      "triangle_meshes_referenced_by_nodes": 955,
+      "geometry_notes": "All visible geometry exported with export_apply=True and export_gn_mesh=True; Geometry Nodes tree instances become individual glTF nodes referencing shared prototype meshes. COL_Collision, render helpers and cameras/lights excluded."
+    },
+    "SJTU_Minhang (bonus)": {
+      "file": "3D_Viewer/models/SJTU_Minhang_Campus_Diorama.glb",
+      "label": "上海交通大学闵行校区 · 方寸交大微缩立体沙盘（非 SI 米制；约 2m 级展台）",
+      "bytes": 28937560,
+      "sha256": "c976360d788dc118cf3d2fe7f6174ab426e67b33393e368e912baf4393238fc0",
+      "gltf_version": "2.0",
+      "generator": "Khronos glTF Blender I/O v5.2.39",
+      "nodes": 771,
+      "mesh_definitions": 764,
+      "materials": 69,
+      "images": 0,
+      "textures": 0,
+      "extensionsUsed": [
+        "KHR_materials_clearcoat"
+      ],
+      "triangles_all_instances": 1044619,
+      "geometry_notes": "Visible meshes, converted text/curves (titles/labels), 58 GN tree instances included; cameras/lights excluded. Diorama units are miniature scale, not 1 unit = 1 m."
+    }
+  }
+}
