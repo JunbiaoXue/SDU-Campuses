@@ -1,0 +1,35 @@
+{
+  "series": {"title_zh": "山海之间", "title_en": "BETWEEN MOUNTAIN AND SEA", "university_zh": "山东大学", "university_en": "SHANDONG UNIVERSITY", "year": "2026", "fps": 24, "width": 1920, "height": 1080, "active_width": 1920, "active_height": 960, "duration_sec": 45.0, "total_frames": 1080, "bpm": 96},
+  "films": {
+    "qingdao": {
+      "title_zh": "向海而书", "title_en": "A CAMPUS BY THE SEA", "campus_zh": "山东大学 · 青岛校区", "campus_en": "SHANDONG UNIVERSITY · QINGDAO CAMPUS", "city_zh": "青岛 · 即墨 · 鳌山湾畔", "coords": "36.3656° N · 120.6820° E",
+      "graphics": {"intro_frames": [0, 120], "endcard_frames": [990, 1080]},
+      "shots": [
+        {"n": "01", "key": "q01_prologue", "start": 120, "end": 210, "caption_zh": "山海之间，学府初现", "caption_en": "A university written between mountain and sea", "label_zh": "序", "label_en": "PROLOGUE"},
+        {"n": "02", "key": "q02_westgate", "start": 210, "end": 300, "caption_zh": "西门 · 山海之门", "caption_en": "WEST GATE · GATEWAY TO THE SEA", "label_zh": "西门", "label_en": "WEST GATE"},
+        {"n": "03", "key": "q03_library", "start": 300, "end": 420, "caption_zh": "图书馆 · 红瓦上的光", "caption_en": "LIBRARY · LIGHT ACROSS TERRACOTTA", "label_zh": "图书馆", "label_en": "LIBRARY"},
+        {"n": "04", "key": "q04_museum", "start": 420, "end": 510, "caption_zh": "博物馆 · 鼎承古今", "caption_en": "MUSEUM · THE DING THROUGH TIME", "label_zh": "博物馆", "label_en": "MUSEUM"},
+        {"n": "05", "key": "q05_sports", "start": 510, "end": 600, "caption_zh": "综合体育馆 · 碧波帆影", "caption_en": "SPORTS CENTER · SAILS ON BLUE WAVES", "label_zh": "综合体育馆", "label_en": "GYMNASIUM"},
+        {"n": "06", "key": "q06_huiwen", "start": 600, "end": 690, "caption_zh": "会文广场 · 双楼对望", "caption_en": "HUIWEN SQUARE · TWIN WINGS IN DIALOGUE", "label_zh": "会文广场", "label_en": "HUIWEN SQUARE"},
+        {"n": "07", "key": "q07_courts", "start": 690, "end": 780, "caption_zh": "华岗苑 · 振声苑 · 红瓦院落", "caption_en": "HUAGANG & ZHENSHENG · COURTYARDS IN TERRACOTTA", "label_zh": "红瓦院落", "label_en": "COURTYARDS"},
+        {"n": "08", "key": "q08_dorm", "start": 780, "end": 870, "caption_zh": "凤凰居 · 红瓦生活区", "caption_en": "FENGHUANGJU · LIFE UNDER RED TILE ROOFS", "label_zh": "凤凰居", "label_en": "RESIDENCES"},
+        {"n": "09", "key": "q09_finale", "start": 870, "end": 990, "caption_zh": "终章 · 向海而书", "caption_en": "FINALE · WRITING TOWARD THE SEA", "label_zh": "终章", "label_en": "FINALE"}
+      ]
+    },
+    "jinan": {
+      "title_zh": "钟鸣泉城", "title_en": "THE BELL OF JINAN", "campus_zh": "山东大学 · 济南中心校区", "campus_en": "SHANDONG UNIVERSITY · JINAN CENTRAL CAMPUS", "city_zh": "济南 · 历城 · 山大南路", "coords": "36.6760° N · 117.0543° E",
+      "graphics": {"intro_frames": [0, 120], "endcard_frames": [990, 1080]},
+      "shots": [
+        {"n": "01", "key": "j01_prologue", "start": 120, "end": 210, "caption_zh": "山海之间，钟声初鸣", "caption_en": "A bell answers the spring city", "label_zh": "序", "label_en": "PROLOGUE"},
+        {"n": "02", "key": "j02_southgate", "start": 210, "end": 300, "caption_zh": "正南门 · 怀抱", "caption_en": "SOUTH GATE · THE EMBRACE", "label_zh": "正南门", "label_en": "SOUTH GATE"},
+        {"n": "03", "key": "j03_dacheng", "start": 300, "end": 420, "caption_zh": "大成广场 · 水木相映", "caption_en": "DACHENG SQUARE · ALONG THE REFLECTING AXIS", "label_zh": "大成广场", "label_en": "DACHENG SQUARE"},
+        {"n": "04", "key": "j04_library", "start": 420, "end": 510, "caption_zh": "文理图书馆 · 大城之书", "caption_en": "LIBRARY · A BOOK FOR THE CITY", "label_zh": "文理图书馆", "label_en": "LIBRARY"},
+        {"n": "05", "key": "j05_zhixin", "start": 510, "end": 600, "caption_zh": "知新楼 · 钟鸣泉城", "caption_en": "ZHIXIN TOWER · BELL OF THE SPRING CITY", "label_zh": "知新楼", "label_en": "ZHIXIN TOWER"},
+        {"n": "06", "key": "j06_wenyuan", "start": 600, "end": 690, "caption_zh": "文渊林 · 法桐隧道", "caption_en": "WENYUAN GROVE · THE PLANE TREE TUNNEL", "label_zh": "文渊林", "label_en": "WENYUAN GROVE"},
+        {"n": "07", "key": "j07_sports", "start": 690, "end": 780, "caption_zh": "体育场 · 刀片体育馆", "caption_en": "STADIUM · ARENA OF BLADES", "label_zh": "体育场", "label_en": "STADIUM"},
+        {"n": "08", "key": "j08_jixia", "start": 780, "end": 870, "caption_zh": "稷下广场 · 智泉叠水", "caption_en": "JIXIA SQUARE · WATERS OF WISDOM", "label_zh": "稷下广场", "label_en": "JIXIA SQUARE"},
+        {"n": "09", "key": "j09_finale", "start": 870, "end": 990, "caption_zh": "终章 · 山高水长", "caption_en": "FINALE · AS MOUNTAINS ENDURE", "label_zh": "终章", "label_en": "FINALE"}
+      ]
+    }
+  }
+}

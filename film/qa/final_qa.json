@@ -1,0 +1,154 @@
+{
+  "generated_at": "2026-12-17 10:48:00",
+  "series": {
+    "title_zh": "山海之间",
+    "title_en": "BETWEEN MOUNTAIN AND SEA",
+    "university": "山东大学 · SHANDONG UNIVERSITY"
+  },
+  "spec_common": {
+    "width": 1920,
+    "height": 1080,
+    "active_picture": [
+      1920,
+      960
+    ],
+    "fps": 24,
+    "duration_seconds": 45.0,
+    "total_frames": 1080,
+    "bpm": 96
+  },
+  "v2_anti_flicker": {
+    "render_samples": 64,
+    "reason": "v1 used 12 EEVEE TAA samples leaving per-frame shadow/Fast-GI speckle; v2 re-rendered all 2×870 3D frames at the same 64-sample quality as approved stills",
+    "unchanged": [
+      "camera paths",
+      "models/materials/lights",
+      "motion graphics typography",
+      "scripts/audio",
+      "subtitles and timing"
+    ],
+    "diagnosis": "film/qa/flicker_diagnosis.md",
+    "evidence": "film/qa/flicker_12spp_vs_64spp.jpg"
+  },
+  "checks": {
+    "all_streams_1920x1080_h264_yuv420p_24fps_1080f": true,
+    "audio_aac_48k_stereo": true,
+    "full_decode_clean": true,
+    "loudness_confirmed": true,
+    "intermediate_frame_cleanup": "done after QA: film/{city}/renders, graphics_frames, composed removed to keep delivery compact; regenerate per film/README.md",
+    "source3d_quality_64_taa_samples": true
+  },
+  "films": {
+    "qingdao": {
+      "title_zh": "向海而书",
+      "title_en": "A CAMPUS BY THE SEA",
+      "university_zh": "山东大学",
+      "campus_zh": "山东大学 · 青岛校区",
+      "mp4": "SDU_Qingdao_Campus_Film_1080p.mp4",
+      "bytes": 105058677,
+      "sha256": "d7b0b1e66aa54f8d1e839b404575e6536ec6afdea2b01008fc4c26db6698cd1a",
+      "poster": "SDU_Qingdao_Campus_Film_Poster.jpg",
+      "poster_sha256": "1afa0c7ddeb6c9b71a057c2c867532fe663655964416b517819a4bb565529b64",
+      "duration_seconds": 45.0,
+      "frames": 1080,
+      "fps": "24/1",
+      "video": {
+        "codec_name": "h264",
+        "profile": "High",
+        "level": 42,
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "bit_rate": "18409904"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "profile": "LC",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_rate": "261305"
+      },
+      "loudness_integrated_lufs": -15.0,
+      "loudness_range_lu": 4.9,
+      "true_peak_dbfs": -3.2,
+      "decode_errors": 0,
+      "decode_returncode": 0,
+      "source_counts": {
+        "3d_render_frames": 870,
+        "composed_frames": 1080,
+        "graphics_frames": 210
+      },
+      "render_samples": 64,
+      "superseded_v1_sha256": "ba12137738a0e2f804b0c3ba48039e7df18bafd56d9bc9c41a4d66f99381a607"
+    },
+    "jinan": {
+      "title_zh": "钟鸣泉城",
+      "title_en": "THE BELL OF JINAN",
+      "university_zh": "山东大学",
+      "campus_zh": "山东大学 · 济南中心校区",
+      "mp4": "SDU_Jinan_Campus_Film_1080p.mp4",
+      "bytes": 94875919,
+      "sha256": "8e0ba7de99bf61af937a310ced90c16ef80766938820993515b27881ffc06c07",
+      "poster": "SDU_Jinan_Campus_Film_Poster.jpg",
+      "poster_sha256": "78f64f1813bce1a7e462cebbec020dbce4e45cc3d44ea0deb9e611d84db47f67",
+      "duration_seconds": 45.0,
+      "frames": 1080,
+      "fps": "24/1",
+      "video": {
+        "codec_name": "h264",
+        "profile": "High",
+        "level": 42,
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "bit_rate": "16600753"
+      },
+      "audio": {
+        "codec_name": "aac",
+        "profile": "LC",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bit_rate": "260136"
+      },
+      "loudness_integrated_lufs": -15.0,
+      "loudness_range_lu": 4.2,
+      "true_peak_dbfs": -3.6,
+      "decode_errors": 0,
+      "decode_returncode": 0,
+      "source_counts": {
+        "3d_render_frames": 870,
+        "composed_frames": 1080,
+        "graphics_frames": 210
+      },
+      "render_samples": 64,
+      "superseded_v1_sha256": "fd1ca297d8bd036ca12d727238c79fd27037747983fc0559d1d1d32af3e166e2"
+    }
+  },
+  "viewer_3d": {
+    "standalone_html": "SDU_Campus_3D_Viewer.html",
+    "launcher": "打开3D校园查看器.command",
+    "glb_qingdao": "3D_Viewer/models/Shandong_University_Qingdao_Campus.glb",
+    "glb_jinan": "3D_Viewer/models/Shandong_University_Jinan_Center_Campus.glb",
+    "qa_report": "3D_Viewer/qa/qa_report.json",
+    "glb_export_summary": "QA/glb_export_summary.json"
+  },
+  "rendered_at": {
+    "qingdao": "2026-12-17 09:18–09:58 (2378.3s)",
+    "jinan": "2026-12-17 09:19–10:43 (2691.0s including resume)"
+  },
+  "composed_encoded_at": {
+    "qingdao": "2026-12-17 10:02–10:08",
+    "jinan": "2026-12-17 10:45–10:47"
+  },
+  "intermediate_frames_removed": true
+}
