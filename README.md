@@ -4,22 +4,35 @@
 
 [**在线体验 · Explore in 3D**](https://junbiaoxue.github.io/SDU-Campuses/)　·　[离线版 · Offline HTML (64 MB)](https://github.com/JunbiaoXue/SDU-Campuses/releases/download/v1.0.0/SDU_Campus_3D_Viewer.html)　·　[影片与下载 · Releases](https://github.com/JunbiaoXue/SDU-Campuses/releases/tag/v1.0.0)　·　[English](#english)
 
-[![山海之间 · 山东大学青岛与济南中心校区](SDU_Qingdao_Jinan_Cover_16x9_2400x1350.jpg)](https://junbiaoxue.github.io/SDU-Campuses/)
+[![山海之间 · 山东大学双校区](docs/gallery/mountain-and-sea.jpg)](https://junbiaoxue.github.io/SDU-Campuses/)
 
-在青岛，从西门沿育贤广场走向红瓦图书馆。按下 **2**，镜头就来到济南，沿大成广场一路望向知新楼。两个校区共 **18 个观景台**，也可以在 Blender 中切换到第一人称漫游。
+从青岛的红瓦图书馆到济南的知新楼，**18 个观景台**串起两座校园。点击封面打开 3D 校园，按 **1 / 2** 切换校区。
 
-支持 WebGL 2 的桌面浏览器即可打开。左键拖动旋转，右键平移，滚轮缩放，双击聚焦。按 **R** 回到全景，**空格** 开关自动旋转。按 **1 / 2** 切换青岛和济南。 如果画面卡顿，可关闭植被。
-
-| 青岛 · 图书馆 / Qingdao Library | 济南 · 知新楼 / Zhixin Tower |
+| 青岛校区 · Qingdao | 济南中心校区 · Jinan Central |
 |:---:|:---:|
-| ![青岛 · 图书馆 / Qingdao Library](3D_Viewer/qa/qa_qingdao_library.png) | ![济南 · 知新楼 / Zhixin Tower](3D_Viewer/qa/qa_jinan_zhixin.png) |
+| [![青岛图书馆的红瓦屋顶](docs/gallery/qingdao-library.jpg)](Qingdao/renders/02_hero_图书馆_红瓦石材采光顶.png)<br>图书馆 · Library | [![济南知新楼钟塔](docs/gallery/jinan-tower.jpg)](Jinan/renders/02_hero_知新楼.png)<br>知新楼 · Zhixin Tower |
+| [![综合体育馆的帆形屋顶](docs/gallery/qingdao-arena.jpg)](Qingdao/renders/04_hero_体育馆_碧波帆影月形屋盖.png)<br>综合体育馆 · Gymnasium | [![文渊林的法桐步道](docs/gallery/jinan-woods.jpg)](Jinan/renders/05_文渊林_法桐隧道.png)<br>文渊林 · Wenyuan Grove |
+| [![华岗苑与振声苑的红瓦院落](docs/gallery/qingdao-courtyards.jpg)](Qingdao/renders/08_华岗苑振声苑_红瓦院落.png)<br>华岗苑与振声苑 · Courtyards | [![从大成广场望向文理图书馆](docs/gallery/jinan-square.jpg)](Jinan/renders/04_ground_大成广场人视.png)<br>大成广场 · Dacheng Square |
 
-## 影片 · Films
+<details>
+<summary>查看 3D 界面与操作方式 · Viewer and controls</summary>
 
-| 1080p MP4 | 时长 / Duration | 制作 / Making of |
-|---|---:|---|
-| [向海而书 · A Campus by the Sea](https://github.com/JunbiaoXue/SDU-Campuses/releases/download/v1.0.0/SDU_Qingdao_Campus_Film_1080p.mp4) | 45 s | [分镜与配乐](film/README.md) |
-| [钟鸣泉城 · The Bell of Jinan](https://github.com/JunbiaoXue/SDU-Campuses/releases/download/v1.0.0/SDU_Jinan_Campus_Film_1080p.mp4) | 45 s | [制作说明](film/README.md) |
+| 青岛 · Qingdao | 济南 · Jinan |
+|:---:|:---:|
+| [![青岛 3D 查看器](3D_Viewer/qa/qa_qingdao.png)](3D_Viewer/qa/qa_qingdao.png) | [![济南 3D 查看器](3D_Viewer/qa/qa_jinan.png)](3D_Viewer/qa/qa_jinan.png) |
+
+用支持 WebGL 2 的浏览器打开。左键拖动旋转，右键平移，滚轮缩放，双击聚焦。按 **R** 回到全景，**空格** 开关自动旋转。画面卡顿时可以隐藏树木。
+
+在 Blender 中还可以[切换到第一人称漫游](Common/README.md)。
+
+</details>
+
+## 校园短片 · Films in 1080p
+
+| 向海而书 · A Campus by the Sea | 钟鸣泉城 · The Bell of Jinan |
+|:---:|:---:|
+| [![向海而书 · A Campus by the Sea](docs/gallery/film-1.jpg)](https://github.com/JunbiaoXue/SDU-Campuses/releases/download/v1.0.0/SDU_Qingdao_Campus_Film_1080p.mp4) | [![钟鸣泉城 · The Bell of Jinan](docs/gallery/film-2.jpg)](https://github.com/JunbiaoXue/SDU-Campuses/releases/download/v1.0.0/SDU_Jinan_Campus_Film_1080p.mp4) |
+| [下载 MP4 · 45 s](https://github.com/JunbiaoXue/SDU-Campuses/releases/download/v1.0.0/SDU_Qingdao_Campus_Film_1080p.mp4)　[制作笔记](film/README.md) | [下载 MP4 · 45 s](https://github.com/JunbiaoXue/SDU-Campuses/releases/download/v1.0.0/SDU_Jinan_Campus_Film_1080p.mp4)　[制作笔记](film/README.md) |
 
 ## 模型与源码 · Models and source
 
@@ -59,7 +72,7 @@ python3 3D_Viewer/make_standalone.py
 
 ## 许可 · Licensing
 
-独立创作，山东大学非官方项目。建筑外观和高度含艺术化处理，不可用于导航或测绘。
+本项目为独立创作，与山东大学无官方关联。建筑外观和高度含艺术化处理，不可用于导航或测绘。
 
 Unofficial artistic reconstruction. Original code [MIT](LICENSE) · Original models, films, music, images and documentation [CC BY 4.0](LICENSES/CC-BY-4.0.txt) by [JunbiaoXue](https://github.com/JunbiaoXue/SDU-Campuses) · Map data [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](LICENSES/ODbL-1.0-NOTICE.txt) · [Three.js MIT](3D_Viewer/vendor/three/LICENSE).
 
