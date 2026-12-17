@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="山东大学青岛校区与济南中心校区 · 离线 3D 校园全景查看器。山海之间，鼠标拖动即可游览。">
+  <title>山东大学校园 3D · 山海之间</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23061722'/%3E%3Cpath d='M10 42 25 20l8 11 5-7 16 18' fill='none' stroke='%2362d8d0' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M12 49q10-5 20 0t20 0' fill='none' stroke='%23efd291' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='45' cy='16' r='4' fill='%23efd291'/%3E%3C/svg%3E">
+  <!-- SDU:STYLES --><link rel="stylesheet" href="./styles.css"><!-- /SDU:STYLES -->
+  <!-- SDU:HEAD --><!-- /SDU:HEAD -->
+</head>
+<body data-campus="qingdao">
+
+<canvas id="scene" aria-label="山东大学校园三维场景，可用鼠标拖动游览" tabindex="-1"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+
+<!-- ───────────────────────── 顶栏 ───────────────────────── -->
+<header class="topbar" id="topbar">
+  <div class="brand" aria-label="山海之间，山东大学校园 3D">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 40 40" fill="none">
+        <circle cx="20" cy="20" r="18.4" stroke="currentColor" stroke-opacity=".38"/>
+        <path class="mark-peak" d="M8.2 25.6 17 12.8l5.3 6.2 4.2-4.5 5.4 10.5" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+        <path class="mark-sea" d="M8.4 29.2q5.8-3 11.6 0t11.6 0" stroke-width="1.3" stroke-linecap="round"/>
+        <circle class="mark-sun" cx="28.3" cy="11.4" r="2.1"/>
+      </svg>
+    </span>
+    <div class="brand-copy">
+      <div class="brand-primary">
+        <span class="brand-name">山海之间</span>
+        <span class="brand-en">BETWEEN MOUNTAIN AND SEA</span>
+      </div>
+      <div class="brand-secondary">
+        <span class="brand-product">山东大学校园 3D</span>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-issue">SDU CAMPUS ATLAS · 2026</span>
+      </div>
+    </div>
+  </div>
+
+  <nav class="campus-tabs" role="tablist" aria-label="选择校区">
+    <button class="campus-tab is-active" type="button" role="tab" id="tab-qingdao" data-campus="qingdao" aria-selected="true" aria-controls="scene">
+      <span class="campus-kicker">01 · QINGDAO</span>
+      <span class="campus-main">青岛校区<em>向海而书</em></span>
+    </button>
+    <button class="campus-tab" type="button" role="tab" id="tab-jinan" data-campus="jinan" aria-selected="false" aria-controls="scene" tabindex="-1">
+      <span class="campus-kicker">02 · JINAN</span>
+      <span class="campus-main">济南中心校区<em>钟鸣泉城</em></span>
+    </button>
+  </nav>
+
+  <div class="top-actions">
+    <button class="icon-btn" type="button" id="btn-perf" aria-expanded="false" aria-controls="perf-panel" title="运行状态">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.2 16.5a8.6 8.6 0 1 1 15.6 0"/><path d="m12 13.6 3.6-4.4"/><circle cx="12" cy="14" r="1.25"/></svg>
+      <span>性能</span>
+    </button>
+    <button class="icon-btn" type="button" id="btn-help" title="使用帮助">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.4"/><path d="M9.7 9.5a2.45 2.45 0 1 1 3.75 2.1c-.9.55-1.45 1-1.45 2"/><circle cx="12" cy="16.7" r=".5" fill="currentColor"/></svg>
+      <span>帮助</span>
+    </button>
+    <button class="icon-btn" type="button" id="btn-full" aria-pressed="false" title="全屏">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 9V4.5H9M15 4.5h4.5V9M19.5 15v4.5H15M9 19.5H4.5V15"/></svg>
+      <span>全屏</span>
+    </button>
+  </div>
+</header>
+
+<!-- ───────────────────────── 观景台 ───────────────────────── -->
+<aside class="view-deck" id="view-deck" aria-label="观景台 · 机位与视角控制">
+  <div class="deck-head">
+    <div class="deck-eyebrow">
+      <span class="eyebrow-rule" aria-hidden="true"></span>
+      <span>VIEW DECK</span>
+      <span class="eyebrow-cn">观景台</span>
+      <span class="deck-count" id="preset-count">10 景</span>
+    </div>
+    <h1 class="deck-title"><span id="campus-title">青岛校区</span><span class="deck-tag" id="campus-tag">向海而书</span></h1>
+    <p class="deck-place" id="campus-place">青岛 · 即墨 · 鳌山湾畔</p>
+    <p class="deck-meta"><span id="campus-coords">36.3656° N · 120.6820° E</span><span class="meta-slash">/</span><span>1 unit = 1 m</span></p>
+  </div>
+
+  <div class="deck-divider" aria-hidden="true"></div>
+
+  <div class="preset-scroll" id="preset-scroll">
+    <ol class="preset-list" id="preset-list" aria-label="校园观景机位"></ol>
+  </div>
+
+  <div class="deck-actions">
+    <div class="deck-action-row">
+      <button class="ctl-btn" type="button" id="btn-reset" title="回到校园全景（R）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5"/><path d="M4.2 4.7v4.2h4.2"/></svg>
+        <span>重置视角</span><kbd>R</kbd>
+      </button>
+      <button class="ctl-btn" type="button" id="btn-autorotate" aria-pressed="false" title="开 / 关自动旋转（Space）">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="12" rx="8.3" ry="3.3"/><path d="m16.8 6.3 3 3.2-4.3.9"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg>
+        <span>自动旋转</span><kbd>Space</kbd>
+      </button>
+    </div>
+    <label class="veg-row" for="toggle-veg" title="隐藏树实例，显著减少三角面">
+      <span class="veg-label"><strong>植被</strong><em id="veg-detail">3,158 株 · 实例化</em></span>
+      <span class="veg-state" id="veg-state">显示</span>
+      <input class="veg-input" id="toggle-veg" type="checkbox" checked>
+      <span class="switch-ui" aria-hidden="true"></span>
+    </label>
+  </div>
+</aside>
+
+<!-- ───────────────────────── 底部提示 ───────────────────────── -->
+<footer class="bottombar" id="bottombar">
+  <div class="hint-pill" role="note" aria-label="操作提示">
+    <span class="hint-item"><span class="key">左键</span>旋转</span>
+    <span class="sep" aria-hidden="true">·</span>
+    <span class="hint-item"><span class="key">右键</span> / <span class="key">Shift</span>+<span class="key">左键</span> 平移</span>
+    <span class="sep" aria-hidden="true">·</span>
+    <span class="hint-item"><span class="key">滚轮</span>缩放</span>
+    <span class="sep" aria-hidden="true">·</span>
+    <span class="hint-item"><span class="key">双击</span>聚焦</span>
+  </div>
+  <a class="map-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>
+  <button class="stat-pill" type="button" id="stat-pill" title="查看运行状态" aria-label="查看运行状态">
+    <span class="live-dot" aria-hidden="true"></span>
+    <span id="stat-text">山东大学 · 3D</span>
+  </button>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- ───────────────────────── 帮助浮层 ───────────────────────── -->
+<dialog id="help-dialog" class="modal" aria-labelledby="help-title">
+  <div class="modal-inner">
+    <header class="modal-head">
+      <div>
+        <div class="modal-kicker">FIELD NOTES · 观景须知</div>
+        <h2 id="help-title">如何观看这座校园</h2>
+      </div>
+      <form method="dialog">
+        <button class="modal-close" type="submit" aria-label="关闭帮助">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </form>
+    </header>
+
+    <div class="help-grid">
+      <section class="help-section">
+        <h3><span>01</span> 鼠标与触控</h3>
+        <ul class="help-list">
+          <li><span class="help-keys"><kbd>左键拖动</kbd></span><span>绕观景目标旋转</span></li>
+          <li><span class="help-keys"><kbd>右键拖动</kbd><kbd>Shift</kbd>+<kbd>左键</kbd></span><span>平移画面</span></li>
+          <li><span class="help-keys"><kbd>滚轮</kbd></span><span>推近 / 拉远镜头</span></li>
+          <li><span class="help-keys"><kbd>双击</kbd></span><span>聚焦到画面中的一点</span></li>
+          <li><span class="help-keys"><kbd>单指</kbd><kbd>双指</kbd></span><span>旋转 · 捏合缩放并平移</span></li>
+        </ul>
+      </section>
+      <section class="help-section">
+        <h3><span>02</span> 键盘快捷键</h3>
+        <ul class="help-list">
+          <li><span class="help-keys"><kbd>R</kbd></span><span>回到当前校园全景</span></li>
+          <li><span class="help-keys"><kbd>1</kbd><kbd>2</kbd></span><span>青岛校区 / 济南中心校区</span></li>
+          <li><span class="help-keys"><kbd>Space</kbd></span><span>开 / 关自动旋转</span></li>
+          <li><span class="help-keys"><kbd>Esc</kbd></span><span>关闭帮助或浮层</span></li>
+        </ul>
+        <h3 class="help-sub"><span>03</span> 关于模型</h3>
+        <p class="help-note">两座校园均为真实几何：校区 GIS 轮廓 + Blender 程序化建模，未使用外部贴图。Y 轴向上，1 unit = 1 m；观景台机位取自原 Blender 命名相机。</p>
+      </section>
+    </div>
+
+    <p class="help-note">非官方校园作品 · <a href="https://github.com/JunbiaoXue/SDU-Campuses" target="_blank" rel="noopener">JunbiaoXue · GitHub</a> · 模型与影像 CC BY 4.0 · 地图数据 ODbL 1.0</p>
+    <footer class="modal-foot">
+      <p>所有资源都在本机 · 离线运行 · 不上传任何数据</p>
+      <form method="dialog"><button class="modal-primary" type="submit">开始探索</button></form>
+    </footer>
+  </div>
+</dialog>
+
+<!-- ───────────────────────── 运行状态浮层 ───────────────────────── -->
+<div id="perf-panel" class="perf-panel" hidden>
+  <div class="perf-head"><span>运行状态</span><span class="perf-kicker">PERFORMANCE</span></div>
+  <dl class="perf-rows">
+    <div><dt>帧率</dt><dd><span id="perf-fps">—</span> <small>fps</small></dd></div>
+    <div><dt>绘制调用</dt><dd id="perf-calls">—</dd></div>
+    <div><dt>本帧三角面</dt><dd id="perf-tris">—</dd></div>
+    <div><dt>像素比</dt><dd id="perf-dpr">—</dd></div>
+    <div><dt>绘制分辨率</dt><dd id="perf-res">—</dd></div>
+    <div><dt>渲染器</dt><dd id="perf-gpu" class="perf-gpu">—</dd></div>
+  </dl>
+  <div class="perf-veg"><span>植被实例</span><span id="perf-veg-stats">—</span></div>
+  <p class="perf-note">帧率在连续转动时采样。若持续偏低，会自动降低像素比；关闭「植被」可隐藏全部树实例，立刻提速。</p>
+</div>
+
+<!-- ───────────────────────── 载入层 ───────────────────────── -->
+<div id="loading" class="loading" role="status" aria-live="polite">
+  <div class="loading-card">
+    <div class="loading-top">
+      <span class="loading-kicker">SHANDONG UNIVERSITY · CAMPUS 3D</span>
+      <span class="loading-year">2026</span>
+    </div>
+    <h2 class="loading-title"><span id="loading-title-main">青岛校区</span><em id="loading-title-tag">向海而书</em></h2>
+    <p class="loading-detail" id="loading-detail">正在铺开你的校园…</p>
+    <div class="loading-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="loading-progress">
+      <span id="loading-bar"></span>
+    </div>
+    <div class="loading-meta">
+      <span id="loading-stage">连接本地模型</span>
+      <span><span id="loading-percent">0%</span> · <span id="loading-bytes">— / 26.9 MB</span></span>
+    </div>
+    <p class="loading-note">离线运行 · 不请求任何外部网络 · 首次载入约需数秒</p>
+    <div class="loading-corners" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  </div>
+</div>
+
+<!-- ───────────────────────── 启动失败兜底 ───────────────────────── -->
+<div id="fatal" class="fatal" hidden role="alert">
+  <div class="fatal-card">
+    <div class="loading-kicker">SOMETHING WENT OFF THE MAP</div>
+    <h2 id="fatal-title">未能打开校园</h2>
+    <p id="fatal-message">场景没有成功载入。</p>
+    <ul id="fatal-hints" class="fatal-hints"></ul>
+    <button class="modal-primary" type="button" id="fatal-retry">重新载入</button>
+  </div>
+</div>
+
+<noscript>
+  <div class="fatal"><div class="fatal-card"><h2>需要启用 JavaScript</h2><p>这个离线 3D 查看器需要 JavaScript 才能载入校园模型。请在浏览器设置中启用后重新打开。</p></div></div>
+</noscript>
+
+<!-- SDU:SCRIPT -->
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.min.js"}}</script>
+<script type="module" src="./app.js"></script>
+<!-- /SDU:SCRIPT -->
+</body>
+</html>
