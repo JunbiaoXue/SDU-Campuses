@@ -1,5 +1,7 @@
 # SDU 校园交互漫游 · SDU Campus Walkthrough
 
+> Linux 下执行完整 Blender 测试需要中文字体。Ubuntu 可安装 `fonts-noto-cjk`，或用 `SDU_WALK_FONT` 指定有权使用的本地字体路径。普通用户只看网页版无需安装字体。
+
 为两个山东大学校园工程（济南中心校区 / 青岛校区）准备的**统一、可直接交互游览的角色控制器**。
 全部是 Blender 内置 Python（无第三方包、无网络、无渲染依赖），运行在 **Blender 5.2 LTS**
 （Python 3.13）实测通过。只读场景数据、只在运行时改相机与临时对象，退出时全部还原。
