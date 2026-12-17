@@ -1,0 +1,33 @@
+{
+  "buildings_inside": 95,
+  "buildings_context": 448,
+  "named_inside": 57,
+  "by_category": {
+    "gym": 1,
+    "dining": 1,
+    "academic": 29,
+    "dorm": 19,
+    "zhixin": 6,
+    "research": 8,
+    "sports_hall": 1,
+    "shao": 1,
+    "culture": 1,
+    "service": 21,
+    "admin": 2,
+    "library": 5
+  },
+  "height_estimates": 89,
+  "roads_total": 305,
+  "roads_campus": 78,
+  "roads_named_campus": 16,
+  "water_polys": 4,
+  "greens": 25,
+  "plazas": 2,
+  "pitches": 5,
+  "pois": 45,
+  "trees_osm": 0,
+  "gates": 8,
+  "boundary_area_m2": 499351.1,
+  "water_area_m2": 2015.5,
+  "building_footprint_area_m2": 137703.0
+}

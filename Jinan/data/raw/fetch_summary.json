@@ -1,0 +1,15 @@
+{
+  "buildings_inside": 95,
+  "buildings_context": 448,
+  "named_inside": 57,
+  "roads_total": 305,
+  "roads_campus": 78,
+  "roads_named_campus": 16,
+  "water_polys": 4,
+  "greens": 25,
+  "plazas": 2,
+  "pitches": 5,
+  "pois": 45,
+  "trees_osm": 0,
+  "gates": 8
+}
