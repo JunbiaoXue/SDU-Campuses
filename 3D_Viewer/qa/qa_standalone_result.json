@@ -1,0 +1,251 @@
+{
+  "suite": "standalone-file",
+  "startedAt": "2026-12-17T02:49:04.043Z",
+  "url": "file://SDU_Campuses/SDU_Campus_3D_Viewer.html",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "fileBytes": 64146892,
+  "browser": {
+    "executablePath": "~/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+    "version": "159.0.8154.6"
+  },
+  "steps": [
+    {
+      "name": "opened via file:// with no server",
+      "ok": true,
+      "detail": {
+        "protocol": "file:",
+        "href": "file://SDU_Campuses/SDU_Campus_3D_Viewer.html",
+        "title": "山东大学校园 3D · 青岛校区 向海而书 · 山海之间",
+        "embeddedNodesLeft": 1,
+        "canvasW": 1440,
+        "canvasH": 900,
+        "loadingHidden": true,
+        "perfSupported": true
+      }
+    },
+    {
+      "name": "single-file viewer boots and becomes ready",
+      "ok": true,
+      "detail": {
+        "campus": "qingdao",
+        "presetId": "p01",
+        "ready": true
+      }
+    },
+    {
+      "name": "embedded base64 blocks: Qingdao decoded & removed, Jinan kept untouched for lazy load",
+      "ok": true,
+      "detail": 1
+    },
+    {
+      "name": "Qingdao embedded GLB parses with identical stats (2,344,836 tris; 3,158 trees → 21 InstancedMesh)",
+      "ok": true,
+      "detail": {
+        "sourceTriangles": 2344836,
+        "effectiveTriangles": 2344836,
+        "vegTriangles": 1851084,
+        "staticTriangles": 493752,
+        "vegTreeCount": 3158,
+        "vegSlots": 9504,
+        "instancedMeshes": 21,
+        "skippedInstances": 0,
+        "meshTargets": 776
+      }
+    },
+    {
+      "name": "only Qingdao parsed at startup (Jinan stays embedded/not parsed)",
+      "ok": true,
+      "detail": [
+        "qingdao"
+      ]
+    },
+    {
+      "name": "canvas fills viewport at 1440×900",
+      "ok": true,
+      "detail": {
+        "protocol": "file:",
+        "href": "file://SDU_Campuses/SDU_Campus_3D_Viewer.html",
+        "title": "山东大学校园 3D · 青岛校区 向海而书 · 山海之间",
+        "embeddedNodesLeft": 1,
+        "canvasW": 1440,
+        "canvasH": 900,
+        "loadingHidden": true,
+        "perfSupported": true
+      }
+    },
+    {
+      "name": "title & campus copy loaded from embedded config",
+      "ok": true,
+      "detail": "山东大学校园 3D · 青岛校区 向海而书 · 山海之间"
+    },
+    {
+      "name": "preset click works in file:// (p02 图书馆: camera + active chip)",
+      "ok": true,
+      "detail": {
+        "active": "p02",
+        "presetId": "p02",
+        "pos": [
+          -26,
+          68.00000000000001,
+          91.99999999999999
+        ]
+      }
+    },
+    {
+      "name": "mouse drag rotates the standalone scene (preset highlight cleared)",
+      "ok": true,
+      "detail": {
+        "dragDist": 111.44479746990267
+      }
+    },
+    {
+      "name": "keyboard R resets to p01 in standalone",
+      "ok": true,
+      "detail": {
+        "pos": [
+          540,
+          760,
+          1335
+        ],
+        "presetId": "p01"
+      }
+    },
+    {
+      "name": "Jinan embedded GLB parses on switch with identical stats (919,753 tris; 817 trees → 11 InstancedMesh)",
+      "ok": true,
+      "detail": {
+        "campus": "jinan",
+        "stats": {
+          "sourceTriangles": 919753,
+          "effectiveTriangles": 919753,
+          "vegTriangles": 522254,
+          "staticTriangles": 397499,
+          "vegTreeCount": 817,
+          "vegSlots": 2246,
+          "instancedMeshes": 11,
+          "skippedInstances": 0,
+          "meshTargets": 1176
+        },
+        "loaded": [
+          "qingdao",
+          "jinan"
+        ]
+      }
+    },
+    {
+      "name": "Jinan tab, theme and p01 view are active after switching",
+      "ok": true,
+      "detail": {
+        "presetId": "p01",
+        "pos": [
+          540.0000000000001,
+          710,
+          960
+        ],
+        "fov": 31.42
+      }
+    },
+    {
+      "name": "both embedded models are now decoded & cached",
+      "ok": true,
+      "detail": [
+        "qingdao",
+        "jinan"
+      ]
+    },
+    {
+      "name": "Jinan base64 block consumed & removed after decoding (no payload left in DOM)",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "Jinan preset p02 (知新楼 · 钟塔) click works in file://",
+      "ok": true,
+      "detail": {
+        "active": "p02",
+        "pos": [
+          48,
+          52.00000000000003,
+          262
+        ]
+      }
+    },
+    {
+      "name": "vegetation toggle works in standalone (fewer rendered triangles)",
+      "ok": true,
+      "detail": {
+        "on": {
+          "calls": 1175,
+          "triangles": 918894
+        },
+        "off": {
+          "calls": 1164,
+          "triangles": 396640
+        }
+      }
+    },
+    {
+      "name": "zero console errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "zero uncaught page errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "zero failed requests",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "zero external / network requests (only the local file:// document)",
+      "ok": true,
+      "detail": [
+        "file://SDU_Campuses/SDU_Campus_3D_Viewer.html"
+      ]
+    }
+  ],
+  "screenshots": {
+    "qa_standalone_qingdao": "qa/qa_standalone_qingdao.png",
+    "qa_standalone_library": "qa/qa_standalone_library.png",
+    "qa_standalone_jinan": "qa/qa_standalone_jinan.png",
+    "qa_standalone_zhixin": "qa/qa_standalone_zhixin.png"
+  },
+  "presets": {},
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "externalRequests": [],
+  "requests": [
+    "file://SDU_Campuses/SDU_Campus_3D_Viewer.html"
+  ],
+  "passed": true,
+  "initialLoadMs": 6002,
+  "jinanFirstSwitchMs": 1280,
+  "initialEmbeddedSize": {
+    "protocol": "file:",
+    "href": "file://SDU_Campuses/SDU_Campus_3D_Viewer.html",
+    "title": "山东大学校园 3D · 青岛校区 向海而书 · 山海之间",
+    "embeddedNodesLeft": 1,
+    "canvasW": 1440,
+    "canvasH": 900,
+    "loadingHidden": true,
+    "perfSupported": true
+  },
+  "finishedAt": "2026-12-17T02:49:20.667Z",
+  "failedSteps": [],
+  "summary": {
+    "steps": 20,
+    "passedSteps": 20,
+    "failedSteps": 0,
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "consoleWarnings": 0
+  }
+}

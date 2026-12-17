@@ -1,0 +1,722 @@
+{
+  "qa_qingdao.png": {
+    "file": "qa_qingdao.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 84.19,
+    "dark_pixel_fraction_luma_lt_10": 0.0,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 100.61,
+    "center_luma_stddev": 22.52,
+    "center_rgb_means": [
+      85.81,
+      112.05,
+      80.39
+    ],
+    "center_chroma_mean_range": 31.65,
+    "center_unique_quantized_colors": 1307,
+    "non_black_verdict": true,
+    "description": "青岛校区 · 校园全景（本地 HTTP 版，完整 UI）"
+  },
+  "qa_jinan.png": {
+    "file": "qa_jinan.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 97.14,
+    "dark_pixel_fraction_luma_lt_10": 0.0,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 117.9,
+    "center_luma_stddev": 28.55,
+    "center_rgb_means": [
+      111.0,
+      121.01,
+      119.94
+    ],
+    "center_chroma_mean_range": 10.01,
+    "center_unique_quantized_colors": 1399,
+    "non_black_verdict": true,
+    "description": "济南中心校区 · 校园全景（本地 HTTP 版，完整 UI）"
+  },
+  "qa_qingdao_library.png": {
+    "file": "qa_qingdao_library.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 108.16,
+    "dark_pixel_fraction_luma_lt_10": 0.0001,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 136.57,
+    "center_luma_stddev": 58.16,
+    "center_rgb_means": [
+      127.61,
+      141.49,
+      134.81
+    ],
+    "center_chroma_mean_range": 13.88,
+    "center_unique_quantized_colors": 1511,
+    "non_black_verdict": true,
+    "description": "青岛 · 图书馆红瓦采光顶（preset p02）"
+  },
+  "qa_qingdao_museum.png": {
+    "file": "qa_qingdao_museum.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 110.84,
+    "dark_pixel_fraction_luma_lt_10": 0.001,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 134.57,
+    "center_luma_stddev": 70.18,
+    "center_rgb_means": [
+      119.55,
+      142.46,
+      133.49
+    ],
+    "center_chroma_mean_range": 22.9,
+    "center_unique_quantized_colors": 1141,
+    "non_black_verdict": true,
+    "description": "青岛 · 博物馆鼎承古今（preset p03）"
+  },
+  "qa_jinan_zhixin.png": {
+    "file": "qa_jinan_zhixin.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 124.93,
+    "dark_pixel_fraction_luma_lt_10": 0.0027,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 153.72,
+    "center_luma_stddev": 64.8,
+    "center_rgb_means": [
+      144.27,
+      156.95,
+      161.83
+    ],
+    "center_chroma_mean_range": 17.56,
+    "center_unique_quantized_colors": 864,
+    "non_black_verdict": true,
+    "description": "济南 · 知新楼钟塔（preset p02）"
+  },
+  "qa_standalone_qingdao.png": {
+    "file": "qa_standalone_qingdao.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 84.19,
+    "dark_pixel_fraction_luma_lt_10": 0.0,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 100.61,
+    "center_luma_stddev": 22.52,
+    "center_rgb_means": [
+      85.81,
+      112.05,
+      80.39
+    ],
+    "center_chroma_mean_range": 31.65,
+    "center_unique_quantized_colors": 1307,
+    "non_black_verdict": true,
+    "description": "单文件 file:// · 青岛校区全景"
+  },
+  "qa_standalone_library.png": {
+    "file": "qa_standalone_library.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 108.16,
+    "dark_pixel_fraction_luma_lt_10": 0.0001,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 136.57,
+    "center_luma_stddev": 58.16,
+    "center_rgb_means": [
+      127.61,
+      141.49,
+      134.81
+    ],
+    "center_chroma_mean_range": 13.88,
+    "center_unique_quantized_colors": 1511,
+    "non_black_verdict": true,
+    "description": "单文件 file:// · 青岛图书馆（点击 preset）"
+  },
+  "qa_standalone_jinan.png": {
+    "file": "qa_standalone_jinan.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 97.14,
+    "dark_pixel_fraction_luma_lt_10": 0.0,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 117.9,
+    "center_luma_stddev": 28.55,
+    "center_rgb_means": [
+      111.0,
+      121.01,
+      119.94
+    ],
+    "center_chroma_mean_range": 10.01,
+    "center_unique_quantized_colors": 1399,
+    "non_black_verdict": true,
+    "description": "单文件 file:// · 济南中心校区全景（切换校区）"
+  },
+  "qa_standalone_zhixin.png": {
+    "file": "qa_standalone_zhixin.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 124.93,
+    "dark_pixel_fraction_luma_lt_10": 0.0027,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 153.72,
+    "center_luma_stddev": 64.8,
+    "center_rgb_means": [
+      144.27,
+      156.95,
+      161.83
+    ],
+    "center_chroma_mean_range": 17.56,
+    "center_unique_quantized_colors": 864,
+    "non_black_verdict": true,
+    "description": "单文件 file:// · 济南知新楼钟塔"
+  },
+  "qa_vegetation_off.png": {
+    "file": "qa_vegetation_off.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 84.39,
+    "dark_pixel_fraction_luma_lt_10": 0.0,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 101.18,
+    "center_luma_stddev": 23.18,
+    "center_rgb_means": [
+      86.19,
+      112.38,
+      82.64
+    ],
+    "center_chroma_mean_range": 29.74,
+    "center_unique_quantized_colors": 1037,
+    "non_black_verdict": true,
+    "description": "本地 HTTP 版 · 隐藏植被后的青岛校园（对比三角面读数）"
+  },
+  "qa_perf_panel.png": {
+    "file": "qa_perf_panel.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 79.15,
+    "dark_pixel_fraction_luma_lt_10": 0.0,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 92.49,
+    "center_luma_stddev": 29.32,
+    "center_rgb_means": [
+      77.69,
+      103.62,
+      73.91
+    ],
+    "center_chroma_mean_range": 29.71,
+    "center_unique_quantized_colors": 1346,
+    "non_black_verdict": true,
+    "description": "性能浮层（帧率、绘制调用、三角面、像素比、GPU）"
+  },
+  "qa_help.png": {
+    "file": "qa_help.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 31.54,
+    "dark_pixel_fraction_luma_lt_10": 0.0,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 34.92,
+    "center_luma_stddev": 13.84,
+    "center_rgb_means": [
+      24.26,
+      39.54,
+      39.56
+    ],
+    "center_chroma_mean_range": 15.3,
+    "center_unique_quantized_colors": 200,
+    "non_black_verdict": true,
+    "description": "帮助对话框（鼠标、触控、键盘与数据说明）"
+  },
+  "qa/presets/qingdao_p01.png": {
+    "file": "qingdao_p01.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 84.19,
+    "dark_pixel_fraction_luma_lt_10": 0.0,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 100.61,
+    "center_luma_stddev": 22.52,
+    "center_rgb_means": [
+      85.81,
+      112.05,
+      80.39
+    ],
+    "center_chroma_mean_range": 31.65,
+    "center_unique_quantized_colors": 1307,
+    "non_black_verdict": true,
+    "description": "qingdao · p01 · 校园全景"
+  },
+  "qa/presets/qingdao_p02.png": {
+    "file": "qingdao_p02.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 108.16,
+    "dark_pixel_fraction_luma_lt_10": 0.0001,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 136.57,
+    "center_luma_stddev": 58.16,
+    "center_rgb_means": [
+      127.61,
+      141.49,
+      134.81
+    ],
+    "center_chroma_mean_range": 13.88,
+    "center_unique_quantized_colors": 1511,
+    "non_black_verdict": true,
+    "description": "qingdao · p02 · 图书馆 · 红瓦采光顶"
+  },
+  "qa/presets/qingdao_p03.png": {
+    "file": "qingdao_p03.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 110.84,
+    "dark_pixel_fraction_luma_lt_10": 0.001,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 134.57,
+    "center_luma_stddev": 70.18,
+    "center_rgb_means": [
+      119.55,
+      142.46,
+      133.49
+    ],
+    "center_chroma_mean_range": 22.9,
+    "center_unique_quantized_colors": 1141,
+    "non_black_verdict": true,
+    "description": "qingdao · p03 · 博物馆 · 鼎承古今"
+  },
+  "qa/presets/qingdao_p04.png": {
+    "file": "qingdao_p04.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 105.77,
+    "dark_pixel_fraction_luma_lt_10": 0.0003,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 133.78,
+    "center_luma_stddev": 64.1,
+    "center_rgb_means": [
+      115.58,
+      143.73,
+      130.35
+    ],
+    "center_chroma_mean_range": 28.15,
+    "center_unique_quantized_colors": 1049,
+    "non_black_verdict": true,
+    "description": "qingdao · p04 · 综合体育馆 · 碧波帆影"
+  },
+  "qa/presets/qingdao_p05.png": {
+    "file": "qingdao_p05.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 113.66,
+    "dark_pixel_fraction_luma_lt_10": 0.0002,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 139.49,
+    "center_luma_stddev": 39.99,
+    "center_rgb_means": [
+      138.23,
+      140.56,
+      137.1
+    ],
+    "center_chroma_mean_range": 3.46,
+    "center_unique_quantized_colors": 986,
+    "non_black_verdict": true,
+    "description": "qingdao · p05 · 西门 · 育贤轴线"
+  },
+  "qa/presets/qingdao_p06.png": {
+    "file": "qingdao_p06.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 131.54,
+    "dark_pixel_fraction_luma_lt_10": 0.0028,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 159.21,
+    "center_luma_stddev": 57.83,
+    "center_rgb_means": [
+      149.97,
+      163.43,
+      161.44
+    ],
+    "center_chroma_mean_range": 13.46,
+    "center_unique_quantized_colors": 1455,
+    "non_black_verdict": true,
+    "description": "qingdao · p06 · 育贤广场 · 东望图书馆"
+  },
+  "qa/presets/qingdao_p07.png": {
+    "file": "qingdao_p07.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 125.48,
+    "dark_pixel_fraction_luma_lt_10": 0.0004,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 156.38,
+    "center_luma_stddev": 47.39,
+    "center_rgb_means": [
+      147.21,
+      161.13,
+      155.89
+    ],
+    "center_chroma_mean_range": 13.92,
+    "center_unique_quantized_colors": 1326,
+    "non_black_verdict": true,
+    "description": "qingdao · p07 · 会文广场 · 双楼对望"
+  },
+  "qa/presets/qingdao_p08.png": {
+    "file": "qingdao_p08.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 86.47,
+    "dark_pixel_fraction_luma_lt_10": 0.0001,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 98.74,
+    "center_luma_stddev": 42.23,
+    "center_rgb_means": [
+      99.28,
+      100.15,
+      90.06
+    ],
+    "center_chroma_mean_range": 10.09,
+    "center_unique_quantized_colors": 1404,
+    "non_black_verdict": true,
+    "description": "qingdao · p08 · 华岗苑与振声苑 · 红瓦院落"
+  },
+  "qa/presets/qingdao_p09.png": {
+    "file": "qingdao_p09.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 100.12,
+    "dark_pixel_fraction_luma_lt_10": 0.0,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 122.4,
+    "center_luma_stddev": 54.35,
+    "center_rgb_means": [
+      123.9,
+      122.44,
+      118.32
+    ],
+    "center_chroma_mean_range": 5.58,
+    "center_unique_quantized_colors": 1073,
+    "non_black_verdict": true,
+    "description": "qingdao · p09 · 凤凰居 · 红瓦生活区"
+  },
+  "qa/presets/qingdao_p10.png": {
+    "file": "qingdao_p10.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 132.87,
+    "dark_pixel_fraction_luma_lt_10": 0.0,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 162.67,
+    "center_luma_stddev": 57.77,
+    "center_rgb_means": [
+      148.77,
+      166.24,
+      180.76
+    ],
+    "center_chroma_mean_range": 31.99,
+    "center_unique_quantized_colors": 339,
+    "non_black_verdict": true,
+    "description": "qingdao · p10 · 体育馆 · 帆影前广场"
+  },
+  "qa/presets/jinan_p01.png": {
+    "file": "jinan_p01.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 97.17,
+    "dark_pixel_fraction_luma_lt_10": 0.0,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 117.93,
+    "center_luma_stddev": 28.54,
+    "center_rgb_means": [
+      111.02,
+      121.03,
+      119.96
+    ],
+    "center_chroma_mean_range": 10.01,
+    "center_unique_quantized_colors": 1400,
+    "non_black_verdict": true,
+    "description": "jinan · p01 · 校园全景"
+  },
+  "qa/presets/jinan_p02.png": {
+    "file": "jinan_p02.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 124.93,
+    "dark_pixel_fraction_luma_lt_10": 0.0027,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 153.72,
+    "center_luma_stddev": 64.8,
+    "center_rgb_means": [
+      144.27,
+      156.95,
+      161.83
+    ],
+    "center_chroma_mean_range": 17.56,
+    "center_unique_quantized_colors": 864,
+    "non_black_verdict": true,
+    "description": "jinan · p02 · 知新楼 · 钟塔"
+  },
+  "qa/presets/jinan_p03.png": {
+    "file": "jinan_p03.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 97.56,
+    "dark_pixel_fraction_luma_lt_10": 0.0041,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 120.53,
+    "center_luma_stddev": 58.43,
+    "center_rgb_means": [
+      109.97,
+      128.86,
+      105.48
+    ],
+    "center_chroma_mean_range": 23.38,
+    "center_unique_quantized_colors": 1590,
+    "non_black_verdict": true,
+    "description": "jinan · p03 · 文理图书馆 · 大成广场"
+  },
+  "qa/presets/jinan_p04.png": {
+    "file": "jinan_p04.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 120.38,
+    "dark_pixel_fraction_luma_lt_10": 0.0002,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 145.15,
+    "center_luma_stddev": 61.1,
+    "center_rgb_means": [
+      133.3,
+      151.33,
+      144.17
+    ],
+    "center_chroma_mean_range": 18.03,
+    "center_unique_quantized_colors": 1610,
+    "non_black_verdict": true,
+    "description": "jinan · p04 · 大成广场 · 人视轴线"
+  },
+  "qa/presets/jinan_p05.png": {
+    "file": "jinan_p05.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 56.76,
+    "dark_pixel_fraction_luma_lt_10": 0.0089,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 65.26,
+    "center_luma_stddev": 47.66,
+    "center_rgb_means": [
+      57.33,
+      72.72,
+      47.78
+    ],
+    "center_chroma_mean_range": 24.94,
+    "center_unique_quantized_colors": 794,
+    "non_black_verdict": true,
+    "description": "jinan · p05 · 文渊林 · 法桐隧道"
+  },
+  "qa/presets/jinan_p06.png": {
+    "file": "jinan_p06.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 91.91,
+    "dark_pixel_fraction_luma_lt_10": 0.0077,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 102.62,
+    "center_luma_stddev": 42.26,
+    "center_rgb_means": [
+      92.52,
+      107.03,
+      106.17
+    ],
+    "center_chroma_mean_range": 14.51,
+    "center_unique_quantized_colors": 1280,
+    "non_black_verdict": true,
+    "description": "jinan · p06 · 体育场与刀片体育馆"
+  },
+  "qa/presets/jinan_p07.png": {
+    "file": "jinan_p07.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 106.03,
+    "dark_pixel_fraction_luma_lt_10": 0.0011,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 126.18,
+    "center_luma_stddev": 49.82,
+    "center_rgb_means": [
+      121.0,
+      130.25,
+      118.76
+    ],
+    "center_chroma_mean_range": 11.5,
+    "center_unique_quantized_colors": 1333,
+    "non_black_verdict": true,
+    "description": "jinan · p07 · 稷下广场 · 智泉叠水"
+  },
+  "qa/presets/jinan_p08.png": {
+    "file": "jinan_p08.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 101.3,
+    "dark_pixel_fraction_luma_lt_10": 0.0094,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 125.48,
+    "center_luma_stddev": 62.55,
+    "center_rgb_means": [
+      119.33,
+      129.66,
+      120.16
+    ],
+    "center_chroma_mean_range": 10.33,
+    "center_unique_quantized_colors": 1358,
+    "non_black_verdict": true,
+    "description": "jinan · p08 · 邵逸夫科学馆"
+  }
+}

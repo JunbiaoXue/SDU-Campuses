@@ -1,0 +1,1919 @@
+{
+  "suite": "local-http",
+  "startedAt": "2026-12-17T02:49:48.325Z",
+  "url": "http://127.0.0.1:51261/index.html",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "browser": {
+    "executablePath": "~/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+    "version": "159.0.8154.6"
+  },
+  "steps": [
+    {
+      "name": "initial campus is Qingdao, preset p01, view ready",
+      "ok": true,
+      "detail": {
+        "campus": "qingdao",
+        "presetId": "p01"
+      }
+    },
+    {
+      "name": "only the current campus is parsed at boot (lazy loading)",
+      "ok": true,
+      "detail": [
+        "qingdao"
+      ]
+    },
+    {
+      "name": "Qingdao stats: 2,344,836 effective tris · 3,158 tree instances → 21 InstancedMesh",
+      "ok": true,
+      "detail": {
+        "sourceTriangles": 2344836,
+        "effectiveTriangles": 2344836,
+        "vegTriangles": 1851084,
+        "staticTriangles": 493752,
+        "vegTreeCount": 3158,
+        "vegSlots": 9504,
+        "instancedMeshes": 21,
+        "skippedInstances": 0,
+        "meshTargets": 776
+      }
+    },
+    {
+      "name": "Qingdao starts at p01 camera position / FOV",
+      "ok": true,
+      "detail": {
+        "pos": [
+          540,
+          760,
+          1335
+        ],
+        "fov": 38.49
+      }
+    },
+    {
+      "name": "auto-rotate is off by default; vegetation shown by default",
+      "ok": true
+    },
+    {
+      "name": "p01 orbit target stays on the original view ray (ground hit at 53.72, 0, 262.18)",
+      "ok": true,
+      "detail": [
+        53.720000000000084,
+        0,
+        262.17626953125
+      ]
+    },
+    {
+      "name": "canvas covers the full viewport (1440×900 CSS px, origin 0,0)",
+      "ok": true,
+      "detail": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 900,
+        "iw": 1440,
+        "ih": 900,
+        "bw": 1440,
+        "bh": 900
+      }
+    },
+    {
+      "name": "UI: Chinese lang, Qingdao title, 10 presets, active p01 = 校园全景",
+      "ok": true,
+      "detail": {
+        "title": "山东大学校园 3D · 青岛校区 向海而书 · 山海之间",
+        "lang": "zh-CN",
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "iw": 1440,
+          "ih": 900,
+          "bw": 1440,
+          "bh": 900
+        },
+        "activeTab": "qingdao",
+        "activeTabText": "01 · QINGDAO 青岛校区向海而书",
+        "tabCount": 2,
+        "presetCount": 10,
+        "activePreset": "p01",
+        "activePresetLabel": "校园全景",
+        "deckCountText": "10 景",
+        "titleText": "青岛校区",
+        "tagText": "向海而书",
+        "coordsText": "36.3656° N · 120.6820° E",
+        "deck": {
+          "x": 16,
+          "y": 92,
+          "w": 308,
+          "h": 599.75,
+          "bottom": 691.75
+        },
+        "topbar": {
+          "x": 16,
+          "y": 14,
+          "w": 1408,
+          "h": 71.5
+        },
+        "overflow": [],
+        "bodyOverflow": "hidden",
+        "activeElement": "BODY",
+        "fonts": {
+          "sans": "-apple-system, \"system-ui\", \"SF Pro Text\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif"
+        }
+      }
+    },
+    {
+      "name": "UI: brand + 1 unit = 1 m + coordinates visible",
+      "ok": true
+    },
+    {
+      "name": "UI: no horizontal text overflow in the 1440×900 layout",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "UI: top bar and view deck fit inside the viewport above the bottom bar",
+      "ok": true,
+      "detail": {
+        "deck": {
+          "x": 16,
+          "y": 92,
+          "w": 308,
+          "h": 599.75,
+          "bottom": 691.75
+        },
+        "topbar": {
+          "x": 16,
+          "y": 14,
+          "w": 1408,
+          "h": 71.5
+        }
+      }
+    },
+    {
+      "name": "qingdao preset p01 (校园全景) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p01",
+        "presetId": "p01",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "qingdao preset p02 (图书馆 · 红瓦采光顶) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p02",
+        "presetId": "p02",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "qingdao preset p03 (博物馆 · 鼎承古今) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p03",
+        "presetId": "p03",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "qingdao preset p04 (综合体育馆 · 碧波帆影) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p04",
+        "presetId": "p04",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "qingdao preset p05 (西门 · 育贤轴线) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p05",
+        "presetId": "p05",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "qingdao preset p06 (育贤广场 · 东望图书馆) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p06",
+        "presetId": "p06",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "qingdao preset p07 (会文广场 · 双楼对望) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p07",
+        "presetId": "p07",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "qingdao preset p08 (华岗苑与振声苑 · 红瓦院落) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p08",
+        "presetId": "p08",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "qingdao preset p09 (凤凰居 · 红瓦生活区) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p09",
+        "presetId": "p09",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "qingdao preset p10 (体育馆 · 帆影前广场) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p10",
+        "presetId": "p10",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "Qingdao preset labels match presets.json order",
+      "ok": true,
+      "detail": [
+        "校园全景",
+        "图书馆 · 红瓦采光顶",
+        "博物馆 · 鼎承古今",
+        "综合体育馆 · 碧波帆影",
+        "西门 · 育贤轴线",
+        "育贤广场 · 东望图书馆",
+        "会文广场 · 双楼对望",
+        "华岗苑与振声苑 · 红瓦院落",
+        "凤凰居 · 红瓦生活区",
+        "体育馆 · 帆影前广场"
+      ]
+    },
+    {
+      "name": "keyboard R resets to p01 (step-free tween, chip highlighted)",
+      "ok": true,
+      "detail": {
+        "presetId": "p01",
+        "pos": [
+          540,
+          760,
+          1335
+        ]
+      }
+    },
+    {
+      "name": "left-drag rotates the camera around a stable target",
+      "ok": true,
+      "detail": {
+        "moved": 708.889201345748,
+        "targetDrift": 0
+      }
+    },
+    {
+      "name": "user drag clears the preset highlight → 自由视角",
+      "ok": true,
+      "detail": {
+        "presetId": null,
+        "activeAfterDrag": 0
+      }
+    },
+    {
+      "name": "wheel up zooms in (distance to target decreases)",
+      "ok": true,
+      "detail": {
+        "dBefore": 1401.7913521836574,
+        "dAfter": 1079.1299931606977
+      }
+    },
+    {
+      "name": "Shift + left-drag pans the orbit target",
+      "ok": true,
+      "detail": {
+        "targetBefore": [
+          53.720000000000084,
+          0,
+          262.17626953125
+        ],
+        "targetAfter": [
+          4.267370750474407,
+          19.941387095014367,
+          232.72308334330856
+        ],
+        "moved": 60.91561077085079
+      }
+    },
+    {
+      "name": "right-drag also pans the orbit target",
+      "ok": true,
+      "detail": {
+        "targetBefore": [
+          4.267370750474407,
+          19.941387095014367,
+          232.72308334330856
+        ],
+        "targetAfter": [
+          -38.05749125426336,
+          10.827231529468117,
+          234.34297497345432
+        ],
+        "moved": 43.32534851892698
+      }
+    },
+    {
+      "name": "「重置视角」button returns to p01",
+      "ok": true,
+      "detail": {
+        "presetId": "p01",
+        "pos": [
+          540,
+          760,
+          1335
+        ]
+      }
+    },
+    {
+      "name": "mouse click on preset p02 tweens the camera to its exact view",
+      "ok": true,
+      "detail": {
+        "presetId": "p02",
+        "pos": [
+          -26,
+          68.00000000000001,
+          91.99999999999999
+        ],
+        "fov": 31.42,
+        "active": "p02"
+      }
+    },
+    {
+      "name": "preset p02 target lies on the original camera ray (framing preserved)",
+      "ok": true,
+      "detail": [
+        141.1100006103516,
+        45.286032306512865,
+        -35.36056073495058
+      ]
+    },
+    {
+      "name": "only p02 is marked active",
+      "ok": true
+    },
+    {
+      "name": "Space turns auto-rotate on; camera keeps orbiting; button aria-pressed=true; just-in-time toast",
+      "ok": true,
+      "detail": {
+        "moved": 9.596043684619337,
+        "autoUiOn": {
+          "pressed": "true",
+          "toast": true,
+          "toastText": "自动旋转 · 开启　按 Space 可随时关闭"
+        }
+      }
+    },
+    {
+      "name": "auto-rotate is smooth enough to be usable in this headless run (fps sampled)",
+      "ok": true,
+      "detail": {
+        "fps": 54.44646097913018
+      }
+    },
+    {
+      "name": "second Space stops auto-rotate (damping fully settles); button aria-pressed=false",
+      "ok": true,
+      "detail": {
+        "settleDrift": 0.0007868264993209606,
+        "pressed": "false"
+      }
+    },
+    {
+      "name": "clicking 植被 hides all tree instances: state=false, checkbox unchecked, label 隐藏",
+      "ok": true,
+      "detail": {
+        "veg": false,
+        "dom": {
+          "checked": false,
+          "state": "隐藏",
+          "toast": "植被已隐藏 · 少画 1.85M 三角面，转动更轻快"
+        }
+      }
+    },
+    {
+      "name": "hiding vegetation drops rendered triangles sharply (≈1.85M fewer; the 21 instanced buckets stop drawing)",
+      "ok": true,
+      "detail": {
+        "trisOn": 2283706,
+        "trisOff": 432622,
+        "callsOn": 670,
+        "callsOff": 649
+      }
+    },
+    {
+      "name": "clicking 植被 again restores the trees and the triangle count",
+      "ok": true,
+      "detail": {
+        "tris": 2283706
+      }
+    },
+    {
+      "name": "性能 popover opens with live renderer readouts",
+      "ok": true,
+      "detail": {
+        "hidden": false,
+        "expanded": "true",
+        "calls": "670",
+        "tris": "2.28M / 2.34M",
+        "dpr": "1.00×",
+        "res": "1440 × 900",
+        "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+        "veg": "3,158 株 · 1.85M 面"
+      }
+    },
+    {
+      "name": "性能 popover closes on second click",
+      "ok": true
+    },
+    {
+      "name": "帮助 dialog opens with keyboard/touch instructions",
+      "ok": true,
+      "detail": {
+        "open": true,
+        "rect": {
+          "x": 350,
+          "y": 218.625,
+          "width": 740,
+          "height": 462.75,
+          "top": 218.625,
+          "right": 1090,
+          "bottom": 681.375,
+          "left": 350
+        }
+      }
+    },
+    {
+      "name": "Escape closes the help dialog",
+      "ok": true
+    },
+    {
+      "name": "double-click on the scene focuses (target moves to hit point, distance shrinks, free-view)",
+      "ok": true,
+      "detail": {
+        "beforeTarget": [
+          53.720000000000084,
+          0,
+          262.17626953125
+        ],
+        "afterTarget": [
+          143.64215932118077,
+          25.014999389648434,
+          364.4376142818718
+        ],
+        "beforePosition": [
+          540,
+          760,
+          1335
+        ],
+        "afterPosition": [
+          233.83589593044707,
+          165.97748977182005,
+          563.4216995291962
+        ],
+        "preseIdAfter": null
+      }
+    },
+    {
+      "name": "tab click switches to Jinan: title, theme, 8 presets, p01 reset",
+      "ok": true
+    },
+    {
+      "name": "Jinan loads from the second GLB lazily; both campuses now cached",
+      "ok": true,
+      "detail": [
+        "qingdao",
+        "jinan"
+      ]
+    },
+    {
+      "name": "Jinan stats: 919,753 effective tris · 817 tree instances → 11 InstancedMesh",
+      "ok": true,
+      "detail": {
+        "sourceTriangles": 919753,
+        "effectiveTriangles": 919753,
+        "vegTriangles": 522254,
+        "staticTriangles": 397499,
+        "vegTreeCount": 817,
+        "vegSlots": 2246,
+        "instancedMeshes": 11,
+        "skippedInstances": 0,
+        "meshTargets": 1176
+      }
+    },
+    {
+      "name": "Jinan initial camera = its p01 (540,710,960) · FOV 31.42 · auto-rotate unchanged",
+      "ok": true,
+      "detail": {
+        "pos": [
+          540.0000000000001,
+          710,
+          960
+        ],
+        "fov": 31.42
+      }
+    },
+    {
+      "name": "jinan preset p01 (校园全景) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p01",
+        "presetId": "p01",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "jinan preset p02 (知新楼 · 钟塔) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p02",
+        "presetId": "p02",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "jinan preset p03 (文理图书馆 · 大成广场) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p03",
+        "presetId": "p03",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "jinan preset p04 (大成广场 · 人视轴线) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p04",
+        "presetId": "p04",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "jinan preset p05 (文渊林 · 法桐隧道) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p05",
+        "presetId": "p05",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "jinan preset p06 (体育场与刀片体育馆) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p06",
+        "presetId": "p06",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "jinan preset p07 (稷下广场 · 智泉叠水) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p07",
+        "presetId": "p07",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "jinan preset p08 (邵逸夫科学馆) → active chip, camera at preset position & FOV, orbit target on original ray",
+      "ok": true,
+      "detail": {
+        "active": "p08",
+        "presetId": "p08",
+        "posOk": true,
+        "fovOk": true,
+        "onRay": true
+      }
+    },
+    {
+      "name": "Jinan preset labels match presets.json order",
+      "ok": true,
+      "detail": [
+        "校园全景",
+        "知新楼 · 钟塔",
+        "文理图书馆 · 大成广场",
+        "大成广场 · 人视轴线",
+        "文渊林 · 法桐隧道",
+        "体育场与刀片体育馆",
+        "稷下广场 · 智泉叠水",
+        "邵逸夫科学馆"
+      ]
+    },
+    {
+      "name": "Jinan 重置视角 button returns to Jinan p01",
+      "ok": true,
+      "detail": {
+        "pos": [
+          540.0000000000001,
+          710,
+          960
+        ],
+        "presetId": "p01"
+      }
+    },
+    {
+      "name": "keyboard 1 switches back to cached Qingdao instantly, reset to its p01",
+      "ok": true,
+      "detail": {
+        "pos": [
+          540,
+          760,
+          1335
+        ],
+        "presetId": "p01"
+      }
+    },
+    {
+      "name": "Qingdao scene is restored with vegetation visible & auto-rotate off",
+      "ok": true
+    },
+    {
+      "name": "zero console errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "zero uncaught page errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "zero failed requests / HTTP ≥400",
+      "ok": true,
+      "detail": {
+        "failedRequests": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "zero external network requests (100% local files)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "only local assets requested (html, css, app, three, addons, presets, 2 GLBs)",
+      "ok": true,
+      "detail": [
+        "http://127.0.0.1:51261/index.html",
+        "http://127.0.0.1:51261/styles.css",
+        "http://127.0.0.1:51261/app.js",
+        "http://127.0.0.1:51261/vendor/three/build/three.module.min.js",
+        "http://127.0.0.1:51261/vendor/three/examples/jsm/controls/OrbitControls.js",
+        "http://127.0.0.1:51261/vendor/three/examples/jsm/loaders/GLTFLoader.js",
+        "http://127.0.0.1:51261/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+        "http://127.0.0.1:51261/presets.json",
+        "http://127.0.0.1:51261/models/Shandong_University_Qingdao_Campus.glb",
+        "http://127.0.0.1:51261/models/Shandong_University_Jinan_Center_Campus.glb"
+      ]
+    }
+  ],
+  "screenshots": {
+    "qa_qingdao": "qa/qa_qingdao.png",
+    "qa_qingdao_library": "qa/qa_qingdao_library.png",
+    "qa_qingdao_museum": "qa/qa_qingdao_museum.png",
+    "qa_vegetation_off": "qa/qa_vegetation_off.png",
+    "qa_perf_panel": "qa/qa_perf_panel.png",
+    "qa_help": "qa/qa_help.png",
+    "qa_jinan": "qa/qa_jinan.png",
+    "qa_jinan_zhixin": "qa/qa_jinan_zhixin.png"
+  },
+  "presets": {
+    "qingdao": [
+      {
+        "id": "p01",
+        "label": "校园全景",
+        "sourceName": "CAM_01_overview_校园航拍总览",
+        "active": true,
+        "screenshot": "qa/presets/qingdao_p01.png",
+        "camera": {
+          "position": [
+            540,
+            760,
+            1335
+          ],
+          "target": [
+            53.720000000000084,
+            0,
+            262.17626953125
+          ],
+          "fov": 38.49
+        },
+        "source": {
+          "position": [
+            540,
+            760,
+            1335
+          ],
+          "fov": 38.49,
+          "rawTarget": [
+            53.72,
+            0,
+            262.17626953125
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 1401.7913521836567,
+          "rawTargetDist": 1401.791352183657
+        },
+        "render": {
+          "calls": 670,
+          "triangles": 2283706
+        },
+        "stats": {
+          "sourceTriangles": 2344836,
+          "effectiveTriangles": 2344836,
+          "vegTriangles": 1851084,
+          "staticTriangles": 493752,
+          "vegTreeCount": 3158,
+          "vegSlots": 9504,
+          "instancedMeshes": 21,
+          "skippedInstances": 0,
+          "meshTargets": 776
+        }
+      },
+      {
+        "id": "p02",
+        "label": "图书馆 · 红瓦采光顶",
+        "sourceName": "CAM_02_hero_图书馆_红瓦石材采光顶",
+        "active": true,
+        "screenshot": "qa/presets/qingdao_p02.png",
+        "camera": {
+          "position": [
+            -26,
+            68.00000000000001,
+            91.99999999999999
+          ],
+          "target": [
+            141.1100006103516,
+            45.286032306512865,
+            -35.36056073495058
+          ],
+          "fov": 31.42
+        },
+        "source": {
+          "position": [
+            -26,
+            68,
+            92
+          ],
+          "fov": 31.42,
+          "rawTarget": [
+            474.286,
+            0,
+            -289.2860107421875
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 211.33477958701812,
+          "rawTargetDist": 632.6840473598901
+        },
+        "render": {
+          "calls": 144,
+          "triangles": 2060253
+        },
+        "stats": {
+          "sourceTriangles": 2344836,
+          "effectiveTriangles": 2344836,
+          "vegTriangles": 1851084,
+          "staticTriangles": 493752,
+          "vegTreeCount": 3158,
+          "vegSlots": 9504,
+          "instancedMeshes": 21,
+          "skippedInstances": 0,
+          "meshTargets": 776
+        }
+      },
+      {
+        "id": "p03",
+        "label": "博物馆 · 鼎承古今",
+        "sourceName": "CAM_03_博物馆_鼎形白墙蓝幕铜板",
+        "active": true,
+        "screenshot": "qa/presets/qingdao_p03.png",
+        "camera": {
+          "position": [
+            18.00000000000002,
+            20.500000000000007,
+            645
+          ],
+          "target": [
+            56.85369380489699,
+            17.262192182925254,
+            556.5
+          ],
+          "fov": 36.18
+        },
+        "source": {
+          "position": [
+            18,
+            20.5,
+            645
+          ],
+          "fov": 36.18,
+          "rawTarget": [
+            264,
+            0,
+            84.66717529296875
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 96.707512230152,
+          "rawTargetDist": 612.2982316193317
+        },
+        "render": {
+          "calls": 408,
+          "triangles": 2177974
+        },
+        "stats": {
+          "sourceTriangles": 2344836,
+          "effectiveTriangles": 2344836,
+          "vegTriangles": 1851084,
+          "staticTriangles": 493752,
+          "vegTreeCount": 3158,
+          "vegSlots": 9504,
+          "instancedMeshes": 21,
+          "skippedInstances": 0,
+          "meshTargets": 776
+        }
+      },
+      {
+        "id": "p04",
+        "label": "综合体育馆 · 碧波帆影",
+        "sourceName": "CAM_04_体育馆_碧波帆影月形屋盖",
+        "active": true,
+        "screenshot": "qa/presets/qingdao_p04.png",
+        "camera": {
+          "position": [
+            31.999999999999986,
+            44,
+            618
+          ],
+          "target": [
+            -76.92639884614685,
+            20.928816349293527,
+            706.5025308521821
+          ],
+          "fov": 38.49
+        },
+        "source": {
+          "position": [
+            32,
+            44,
+            618
+          ],
+          "fov": 38.49,
+          "rawTarget": [
+            -175.738,
+            0,
+            786.7868041992188
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 142.23198602239907,
+          "rawTargetDist": 271.2564504593124
+        },
+        "render": {
+          "calls": 63,
+          "triangles": 1988144
+        },
+        "stats": {
+          "sourceTriangles": 2344836,
+          "effectiveTriangles": 2344836,
+          "vegTriangles": 1851084,
+          "staticTriangles": 493752,
+          "vegTreeCount": 3158,
+          "vegSlots": 9504,
+          "instancedMeshes": 21,
+          "skippedInstances": 0,
+          "meshTargets": 776
+        }
+      },
+      {
+        "id": "p05",
+        "label": "西门 · 育贤轴线",
+        "sourceName": "CAM_05_ground_西门育贤广场轴线",
+        "active": true,
+        "screenshot": "qa/presets/qingdao_p05.png",
+        "camera": {
+          "position": [
+            -214.99999999999983,
+            1.9000000000000377,
+            -64.50000000000001
+          ],
+          "target": [
+            141.1999969482422,
+            20.0423575246477,
+            -64.68996473036225
+          ],
+          "fov": 44.1
+        },
+        "source": {
+          "position": [
+            -215,
+            1.9,
+            -64.5
+          ],
+          "fov": 44.1,
+          "rawTarget": [
+            484.094,
+            37.507,
+            -64.87283325195312
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 356.66177121900597,
+          "rawTargetDist": 700.0002987782461
+        },
+        "render": {
+          "calls": 359,
+          "triangles": 2126171
+        },
+        "stats": {
+          "sourceTriangles": 2344836,
+          "effectiveTriangles": 2344836,
+          "vegTriangles": 1851084,
+          "staticTriangles": 493752,
+          "vegTreeCount": 3158,
+          "vegSlots": 9504,
+          "instancedMeshes": 21,
+          "skippedInstances": 0,
+          "meshTargets": 776
+        }
+      },
+      {
+        "id": "p06",
+        "label": "育贤广场 · 东望图书馆",
+        "sourceName": "CAM_06_ground_育贤广场东望图书馆",
+        "active": true,
+        "screenshot": "qa/presets/qingdao_p06.png",
+        "camera": {
+          "position": [
+            -142.00000000000085,
+            1.7999999999999368,
+            -63.499999999999986
+          ],
+          "target": [
+            141.1999969482422,
+            20.445513485939205,
+            -64.81920326916392
+          ],
+          "fov": 41.11
+        },
+        "source": {
+          "position": [
+            -142,
+            1.8,
+            -63.5
+          ],
+          "fov": 41.11,
+          "rawTarget": [
+            556.48,
+            47.787,
+            -66.753662109375
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 283.8161971098629,
+          "rawTargetDist": 699.9997863471973
+        },
+        "render": {
+          "calls": 298,
+          "triangles": 2085497
+        },
+        "stats": {
+          "sourceTriangles": 2344836,
+          "effectiveTriangles": 2344836,
+          "vegTriangles": 1851084,
+          "staticTriangles": 493752,
+          "vegTreeCount": 3158,
+          "vegSlots": 9504,
+          "instancedMeshes": 21,
+          "skippedInstances": 0,
+          "meshTargets": 776
+        }
+      },
+      {
+        "id": "p07",
+        "label": "会文广场 · 双楼对望",
+        "sourceName": "CAM_07_会文广场_双楼对置",
+        "active": true,
+        "screenshot": "qa/presets/qingdao_p07.png",
+        "camera": {
+          "position": [
+            318,
+            21.000000000000014,
+            -57.500000000000014
+          ],
+          "target": [
+            589.5129976093915,
+            0.05000000074505806,
+            -65.04194428553326
+          ],
+          "fov": 37.3
+        },
+        "source": {
+          "position": [
+            318,
+            21,
+            -57.5
+          ],
+          "fov": 37.3,
+          "rawTarget": [
+            590.161,
+            0,
+            -65.05994415283203
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 272.4244689715157,
+          "rawTargetDist": 273.0746467114696
+        },
+        "render": {
+          "calls": 121,
+          "triangles": 1991777
+        },
+        "stats": {
+          "sourceTriangles": 2344836,
+          "effectiveTriangles": 2344836,
+          "vegTriangles": 1851084,
+          "staticTriangles": 493752,
+          "vegTreeCount": 3158,
+          "vegSlots": 9504,
+          "instancedMeshes": 21,
+          "skippedInstances": 0,
+          "meshTargets": 776
+        }
+      },
+      {
+        "id": "p08",
+        "label": "华岗苑与振声苑 · 红瓦院落",
+        "sourceName": "CAM_08_华岗苑振声苑_红瓦院落",
+        "active": true,
+        "screenshot": "qa/presets/qingdao_p08.png",
+        "camera": {
+          "position": [
+            -155.99999999999997,
+            63.99999999999999,
+            24.999999999999687
+          ],
+          "target": [
+            -31.088573685788763,
+            10.061147390480336,
+            254.9499969482419
+          ],
+          "fov": 31.42
+        },
+        "source": {
+          "position": [
+            -156,
+            64,
+            25
+          ],
+          "fov": 31.42,
+          "rawTarget": [
+            -7.789,
+            0,
+            297.84228515625
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 267.187696837221,
+          "rawTargetDist": 317.0258870980167
+        },
+        "render": {
+          "calls": 418,
+          "triangles": 2198721
+        },
+        "stats": {
+          "sourceTriangles": 2344836,
+          "effectiveTriangles": 2344836,
+          "vegTriangles": 1851084,
+          "staticTriangles": 493752,
+          "vegTreeCount": 3158,
+          "vegSlots": 9504,
+          "instancedMeshes": 21,
+          "skippedInstances": 0,
+          "meshTargets": 776
+        }
+      },
+      {
+        "id": "p09",
+        "label": "凤凰居 · 红瓦生活区",
+        "sourceName": "CAM_09_凤凰居_红瓦生活区",
+        "active": true,
+        "screenshot": "qa/presets/qingdao_p09.png",
+        "camera": {
+          "position": [
+            110.00000000000009,
+            62.00000000000003,
+            548
+          ],
+          "target": [
+            347.522537642686,
+            15.359249087554259,
+            852.0288162111556
+          ],
+          "fov": 34.11
+        },
+        "source": {
+          "position": [
+            110,
+            62,
+            548
+          ],
+          "fov": 34.11,
+          "rawTarget": [
+            425.741,
+            0,
+            952.1484375
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 388.6204274361483,
+          "rawTargetDist": 516.5968821186317
+        },
+        "render": {
+          "calls": 244,
+          "triangles": 2080772
+        },
+        "stats": {
+          "sourceTriangles": 2344836,
+          "effectiveTriangles": 2344836,
+          "vegTriangles": 1851084,
+          "staticTriangles": 493752,
+          "vegTreeCount": 3158,
+          "vegSlots": 9504,
+          "instancedMeshes": 21,
+          "skippedInstances": 0,
+          "meshTargets": 776
+        }
+      },
+      {
+        "id": "p10",
+        "label": "体育馆 · 帆影前广场",
+        "sourceName": "CAM_10_体育馆_帆影与碧波前广场",
+        "active": true,
+        "screenshot": "qa/presets/qingdao_p10.png",
+        "camera": {
+          "position": [
+            -192.00000000000003,
+            12.49999999999999,
+            792
+          ],
+          "target": [
+            -96.6996997021165,
+            13.513808690904,
+            729.1423632710656
+          ],
+          "fov": 44.1
+        },
+        "source": {
+          "position": [
+            -192,
+            12.5,
+            792
+          ],
+          "fov": 44.1,
+          "rawTarget": [
+            392.318,
+            18.716,
+            406.59881591796875
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 114.1676729204691,
+          "rawTargetDist": 700.0001689084309
+        },
+        "render": {
+          "calls": 479,
+          "triangles": 2215402
+        },
+        "stats": {
+          "sourceTriangles": 2344836,
+          "effectiveTriangles": 2344836,
+          "vegTriangles": 1851084,
+          "staticTriangles": 493752,
+          "vegTreeCount": 3158,
+          "vegSlots": 9504,
+          "instancedMeshes": 21,
+          "skippedInstances": 0,
+          "meshTargets": 776
+        }
+      }
+    ],
+    "jinan": [
+      {
+        "id": "p01",
+        "label": "校园全景",
+        "sourceName": "CAM_01_overview_校园航拍总览",
+        "active": true,
+        "screenshot": "qa/presets/jinan_p01.png",
+        "camera": {
+          "position": [
+            540.0000000000001,
+            710,
+            960
+          ],
+          "target": [
+            10.676623767688625,
+            18.93919584255923,
+            63.09121962906761
+          ],
+          "fov": 31.42
+        },
+        "source": {
+          "position": [
+            540,
+            710,
+            960
+          ],
+          "fov": 31.42,
+          "rawTarget": [
+            -3.83,
+            0,
+            38.51055908203125
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 1249.8774467823537,
+          "rawTargetDist": 1284.1315581447684
+        },
+        "render": {
+          "calls": 1175,
+          "triangles": 918894
+        },
+        "stats": {
+          "sourceTriangles": 919753,
+          "effectiveTriangles": 919753,
+          "vegTriangles": 522254,
+          "staticTriangles": 397499,
+          "vegTreeCount": 817,
+          "vegSlots": 2246,
+          "instancedMeshes": 11,
+          "skippedInstances": 0,
+          "meshTargets": 1176
+        }
+      },
+      {
+        "id": "p02",
+        "label": "知新楼 · 钟塔",
+        "sourceName": "CAM_02_hero_知新楼",
+        "active": true,
+        "screenshot": "qa/presets/jinan_p02.png",
+        "camera": {
+          "position": [
+            48,
+            52.00000000000003,
+            262
+          ],
+          "target": [
+            -9.171841824903176,
+            65.33993499867417,
+            -14.329999923706055
+          ],
+          "fov": 37.3
+        },
+        "source": {
+          "position": [
+            48,
+            52,
+            262
+          ],
+          "fov": 37.3,
+          "rawTarget": [
+            -93.666,
+            85.055,
+            -422.71759033203125
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 282.49750834521706,
+          "rawTargetDist": 700.000047922215
+        },
+        "render": {
+          "calls": 323,
+          "triangles": 698578
+        },
+        "stats": {
+          "sourceTriangles": 919753,
+          "effectiveTriangles": 919753,
+          "vegTriangles": 522254,
+          "staticTriangles": 397499,
+          "vegTreeCount": 817,
+          "vegSlots": 2246,
+          "instancedMeshes": 11,
+          "skippedInstances": 0,
+          "meshTargets": 1176
+        }
+      },
+      {
+        "id": "p03",
+        "label": "文理图书馆 · 大成广场",
+        "sourceName": "CAM_03_图书馆_大成广场",
+        "active": true,
+        "screenshot": "qa/presets/jinan_p03.png",
+        "camera": {
+          "position": [
+            -114.99999999999999,
+            55.000000000000014,
+            392
+          ],
+          "target": [
+            -25.513296728454538,
+            10.727546281056044,
+            277.0799865722656
+          ],
+          "fov": 27.11
+        },
+        "source": {
+          "position": [
+            -115,
+            55,
+            392
+          ],
+          "fov": 27.11,
+          "rawTarget": [
+            -3.83,
+            0,
+            249.2340087890625
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 152.23182882346353,
+          "rawTargetDist": 189.1187382213658
+        },
+        "render": {
+          "calls": 496,
+          "triangles": 702236
+        },
+        "stats": {
+          "sourceTriangles": 919753,
+          "effectiveTriangles": 919753,
+          "vegTriangles": 522254,
+          "staticTriangles": 397499,
+          "vegTreeCount": 817,
+          "vegSlots": 2246,
+          "instancedMeshes": 11,
+          "skippedInstances": 0,
+          "meshTargets": 1176
+        }
+      },
+      {
+        "id": "p04",
+        "label": "大成广场 · 人视轴线",
+        "sourceName": "CAM_04_ground_大成广场人视",
+        "active": true,
+        "screenshot": "qa/presets/jinan_p04.png",
+        "camera": {
+          "position": [
+            -21,
+            1.7499999999999822,
+            432
+          ],
+          "target": [
+            -20.5416519335569,
+            24.900106612718748,
+            274.305032237275
+          ],
+          "fov": 51.48
+        },
+        "source": {
+          "position": [
+            -21,
+            1.75,
+            432
+          ],
+          "fov": 51.48,
+          "rawTarget": [
+            -18.987,
+            103.422,
+            -260.57403564453125
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 159.38582238335107,
+          "rawTargetDist": 700.0000304299652
+        },
+        "render": {
+          "calls": 802,
+          "triangles": 812460
+        },
+        "stats": {
+          "sourceTriangles": 919753,
+          "effectiveTriangles": 919753,
+          "vegTriangles": 522254,
+          "staticTriangles": 397499,
+          "vegTreeCount": 817,
+          "vegSlots": 2246,
+          "instancedMeshes": 11,
+          "skippedInstances": 0,
+          "meshTargets": 1176
+        }
+      },
+      {
+        "id": "p05",
+        "label": "文渊林 · 法桐隧道",
+        "sourceName": "CAM_05_文渊林_法桐隧道",
+        "active": true,
+        "screenshot": "qa/presets/jinan_p05.png",
+        "camera": {
+          "position": [
+            -127.99999999999997,
+            2.199999999999992,
+            162.99999999999994
+          ],
+          "target": [
+            -127.99999999999999,
+            7.5659763958182475,
+            272.6537653013649
+          ],
+          "fov": 51.48
+        },
+        "source": {
+          "position": [
+            -128,
+            2.2,
+            163
+          ],
+          "fov": 51.48,
+          "rawTarget": [
+            -128,
+            36.414,
+            862.163330078125
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 109.78498051849947,
+          "rawTargetDist": 699.9999713728088
+        },
+        "render": {
+          "calls": 235,
+          "triangles": 610073
+        },
+        "stats": {
+          "sourceTriangles": 919753,
+          "effectiveTriangles": 919753,
+          "vegTriangles": 522254,
+          "staticTriangles": 397499,
+          "vegTreeCount": 817,
+          "vegSlots": 2246,
+          "instancedMeshes": 11,
+          "skippedInstances": 0,
+          "meshTargets": 1176
+        }
+      },
+      {
+        "id": "p06",
+        "label": "体育场与刀片体育馆",
+        "sourceName": "CAM_06_体育场与体育馆",
+        "active": true,
+        "screenshot": "qa/presets/jinan_p06.png",
+        "camera": {
+          "position": [
+            110,
+            120.00000000000003,
+            -60
+          ],
+          "target": [
+            -100.6723389232202,
+            0.06300000101326475,
+            -195.58094325904744
+          ],
+          "fov": 35.12
+        },
+        "source": {
+          "position": [
+            110,
+            120,
+            -60
+          ],
+          "fov": 35.12,
+          "rawTarget": [
+            -100.783,
+            0,
+            -195.65216064453125
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 277.7587271916945,
+          "rawTargetDist": 277.90462712328076
+        },
+        "render": {
+          "calls": 216,
+          "triangles": 645697
+        },
+        "stats": {
+          "sourceTriangles": 919753,
+          "effectiveTriangles": 919753,
+          "vegTriangles": 522254,
+          "staticTriangles": 397499,
+          "vegTreeCount": 817,
+          "vegSlots": 2246,
+          "instancedMeshes": 11,
+          "skippedInstances": 0,
+          "meshTargets": 1176
+        }
+      },
+      {
+        "id": "p07",
+        "label": "稷下广场 · 智泉叠水",
+        "sourceName": "CAM_07_稷下广场",
+        "active": true,
+        "screenshot": "qa/presets/jinan_p07.png",
+        "camera": {
+          "position": [
+            -177.99999999999997,
+            57.99999999999999,
+            -320
+          ],
+          "target": [
+            -237.63600311702953,
+            0.41999998688697815,
+            -181.19105841270735
+          ],
+          "fov": 37.3
+        },
+        "source": {
+          "position": [
+            -178,
+            58,
+            -320
+          ],
+          "fov": 37.3,
+          "rawTarget": [
+            -238.071,
+            0,
+            -180.17855834960938
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 161.6781727193528,
+          "rawTargetDist": 162.85748550862988
+        },
+        "render": {
+          "calls": 363,
+          "triangles": 651688
+        },
+        "stats": {
+          "sourceTriangles": 919753,
+          "effectiveTriangles": 919753,
+          "vegTriangles": 522254,
+          "staticTriangles": 397499,
+          "vegTreeCount": 817,
+          "vegSlots": 2246,
+          "instancedMeshes": 11,
+          "skippedInstances": 0,
+          "meshTargets": 1176
+        }
+      },
+      {
+        "id": "p08",
+        "label": "邵逸夫科学馆",
+        "sourceName": "CAM_08_邵逸夫科学馆",
+        "active": true,
+        "screenshot": "qa/presets/jinan_p08.png",
+        "camera": {
+          "position": [
+            258,
+            48,
+            160
+          ],
+          "target": [
+            168.47784875730673,
+            19.614999771118168,
+            107.59691224281593
+          ],
+          "fov": 37.3
+        },
+        "source": {
+          "position": [
+            258,
+            48,
+            160
+          ],
+          "fov": 37.3,
+          "rawTarget": [
+            106.615,
+            0,
+            71.38459777832031
+          ]
+        },
+        "checks": {
+          "positionMatchesPreset": true,
+          "fovMatchesPreset": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 107.54537371547138,
+          "rawTargetDist": 181.86288168812808
+        },
+        "render": {
+          "calls": 482,
+          "triangles": 753977
+        },
+        "stats": {
+          "sourceTriangles": 919753,
+          "effectiveTriangles": 919753,
+          "vegTriangles": 522254,
+          "staticTriangles": 397499,
+          "vegTreeCount": 817,
+          "vegSlots": 2246,
+          "instancedMeshes": 11,
+          "skippedInstances": 0,
+          "meshTargets": 1176
+        }
+      }
+    ]
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "consoleWarnings": [],
+  "consoleInfo": [
+    {
+      "type": "info",
+      "text": "[SDU 3D] qingdao: 2.34M tris · 3,158 tree instances → 21 InstancedMesh · 776 static meshes"
+    },
+    {
+      "type": "info",
+      "text": "[SDU 3D] jinan: 920K tris · 817 tree instances → 11 InstancedMesh · 1176 static meshes"
+    }
+  ],
+  "failedRequests": [],
+  "badResponses": [],
+  "externalRequests": [],
+  "requests": [
+    "/index.html",
+    "/styles.css",
+    "/app.js",
+    "/vendor/three/build/three.module.min.js",
+    "/vendor/three/examples/jsm/controls/OrbitControls.js",
+    "/vendor/three/examples/jsm/loaders/GLTFLoader.js",
+    "/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+    "/presets.json",
+    "/models/Shandong_University_Qingdao_Campus.glb",
+    "/models/Shandong_University_Jinan_Center_Campus.glb"
+  ],
+  "passed": true,
+  "initialLoadWallMs": 6069,
+  "drag": {
+    "beforePosition": [
+      540,
+      760,
+      1335
+    ],
+    "afterPosition": [
+      -121.41626142812694,
+      994.4286303994087,
+      1234.5229073265486
+    ],
+    "beforeTarget": [
+      53.720000000000084,
+      0,
+      262.17626953125
+    ],
+    "afterTarget": [
+      53.720000000000084,
+      0,
+      262.17626953125
+    ],
+    "beforeQuat": [
+      -0.27622759792893337,
+      0.20257495339678747,
+      0.05968067057277536,
+      0.9376032849551481
+    ],
+    "afterQuat": [
+      -0.3826584012874535,
+      -0.08215634105567923,
+      -0.03418660287852688,
+      0.9195945626916784
+    ]
+  },
+  "wheel": {
+    "distanceBefore": 1401.7913521836574,
+    "distanceAfter": 1079.1299931606977
+  },
+  "shiftPan": {
+    "targetBefore": [
+      53.720000000000084,
+      0,
+      262.17626953125
+    ],
+    "targetAfter": [
+      4.267370750474407,
+      19.941387095014367,
+      232.72308334330856
+    ],
+    "moved": 60.91561077085079
+  },
+  "rightPan": {
+    "targetBefore": [
+      4.267370750474407,
+      19.941387095014367,
+      232.72308334330856
+    ],
+    "targetAfter": [
+      -38.05749125426336,
+      10.827231529468117,
+      234.34297497345432
+    ],
+    "moved": 43.32534851892698
+  },
+  "autoRotateOn": {
+    "moved": 9.596043684619337,
+    "fps": 54.44646097913018,
+    "ui": {
+      "pressed": "true",
+      "toast": true,
+      "toastText": "自动旋转 · 开启　按 Space 可随时关闭"
+    }
+  },
+  "autoRotateOff": {
+    "settleDrift": 0.0007868264993209606,
+    "pressed": "false"
+  },
+  "vegetation": {
+    "on": {
+      "triangles": 2283706,
+      "calls": 670,
+      "stats": {
+        "sourceTriangles": 2344836,
+        "effectiveTriangles": 2344836,
+        "vegTriangles": 1851084,
+        "staticTriangles": 493752,
+        "vegTreeCount": 3158,
+        "vegSlots": 9504,
+        "instancedMeshes": 21,
+        "skippedInstances": 0,
+        "meshTargets": 776
+      }
+    },
+    "off": {
+      "triangles": 432622,
+      "calls": 649,
+      "stats": {
+        "sourceTriangles": 2344836,
+        "effectiveTriangles": 2344836,
+        "vegTriangles": 1851084,
+        "staticTriangles": 493752,
+        "vegTreeCount": 3158,
+        "vegSlots": 9504,
+        "instancedMeshes": 21,
+        "skippedInstances": 0,
+        "meshTargets": 776
+      }
+    },
+    "domOff": {
+      "checked": false,
+      "state": "隐藏",
+      "toast": "植被已隐藏 · 少画 1.85M 三角面，转动更轻快"
+    }
+  },
+  "perfPanel": {
+    "hidden": false,
+    "expanded": "true",
+    "calls": "670",
+    "tris": "2.28M / 2.34M",
+    "dpr": "1.00×",
+    "res": "1440 × 900",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+    "veg": "3,158 株 · 1.85M 面"
+  },
+  "doubleClickFocus": {
+    "beforeTarget": [
+      53.720000000000084,
+      0,
+      262.17626953125
+    ],
+    "afterTarget": [
+      143.64215932118077,
+      25.014999389648434,
+      364.4376142818718
+    ],
+    "beforePosition": [
+      540,
+      760,
+      1335
+    ],
+    "afterPosition": [
+      233.83589593044707,
+      165.97748977182005,
+      563.4216995291962
+    ],
+    "preseIdAfter": null
+  },
+  "jinanFirstSwitchMs": 1240,
+  "qingdaoCachedSwitchMs": 770,
+  "finishedAt": "2026-12-17T02:50:46.234Z",
+  "failedSteps": [],
+  "summary": {
+    "steps": 64,
+    "passedSteps": 64,
+    "failedSteps": 0,
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "consoleWarnings": 0
+  }
+}

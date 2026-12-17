@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-17T05:54:48+00:00",
+  "file": "SDU_Campus_3D_Viewer.html",
+  "bytes": 64151192,
+  "sha256": "cf5093a23b86649527df2469a55d425f096f0eb5e3f7bd263ddc2def4580d8fc",
+  "parts": {
+    "bundle_bytes": 655284,
+    "styles_bytes": 33756,
+    "qingdao_glb_bytes": 26900688,
+    "jinan_glb_bytes": 20680008,
+    "qingdao_glb_sha256": "5a48102aa1603edb6b5215baa7f0b2e1cd3d061e7a692f2417b4758b69eab1c5",
+    "jinan_glb_sha256": "483d2cf99d2c13c3d93d376ec0ad676ef64ba82e7a78711622b8845dc18ff1e5",
+    "presets_sha256": "6dc96708dc9778c003639256dbeac30f5c8856577884c768ecb40f88f900aad1"
+  },
+  "app_sha256": "d5f8428d15381cff5745f74e61803892e0c4dab4581e7edb4f6492da9831a2bc",
+  "styles_sha256": "31a67e0bad9e9b5345f286c6b9297b201db66f9ba3a13206e08046624da3a531",
+  "index_sha256": "4091df6139ec8621e078dffb1c9e7a9d79a3b88d0d5bdf8fd6d7b2109edcae56"
+}

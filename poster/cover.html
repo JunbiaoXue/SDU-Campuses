@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=2400, initial-scale=1">
+<title>山海之间 · 山东大学 青岛 × 济南 · 4:3 封面</title>
+<style>
+  :root{
+    --ink:#061417; --inkq:#04191F; --inkj:#18100C;
+    --ivory:#fff7e6; --ivory2:#f4e2c4; --gold:#edc681; --gold2:#d6a55f;
+    --peach:#f4cda4; --cyan:#9bdad9; --red:#b34332; --umber:#1b120e;
+    --serif:"Songti SC","STSong","Noto Serif CJK SC",serif;
+    --sans:"Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;
+    --heiti:"Hiragino Sans GB","PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:2400px;height:1800px;overflow:hidden;background:#061417}
+  body{font-family:var(--sans);color:var(--ivory);-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+  #stage{position:relative;width:2400px;height:1800px;overflow:hidden;background:
+      linear-gradient(90deg,#041920 0%,#05191f 47%,#1a110d 53%,#1c120e 100%)}
+  /* photographic diptych */
+  .photo{position:absolute;top:0;width:1200px;height:1800px;overflow:hidden;z-index:1}
+  .photo.q{left:0;background:#1d414d}
+  .photo.j{left:1200px;background:#273a48}
+  .photo img{position:absolute;left:50%;height:auto;max-width:none;display:block}
+  .photo.q img{top:0;height:1320px;transform:translateX(-50%);filter:saturate(1.12) contrast(1.045) brightness(.90)}
+  .photo.j img{top:76px;height:1450px;transform:translateX(-52%);filter:saturate(1.06) contrast(1.04) brightness(.88)}
+  /* tonal washes binding both sides to the series palette */
+  .wash{position:absolute;inset:0;z-index:3;pointer-events:none}
+  .wash.q{background:
+      radial-gradient(1100px 720px at 26% 30%, rgba(111,222,220,.12), transparent 68%),
+      linear-gradient(118deg,rgba(4,93,107,.20) 0%,rgba(9,61,72,.04) 47%,rgba(248,146,88,.14) 100%);
+      mix-blend-mode:soft-light}
+  .wash.j{left:1200px;background:
+      radial-gradient(1050px 760px at 76% 30%, rgba(255,208,136,.15), transparent 68%),
+      linear-gradient(118deg,rgba(255,199,128,.10) 0%,rgba(153,82,49,.07) 55%,rgba(32,17,11,.24) 100%);
+      mix-blend-mode:soft-light}
+  /* scrims */
+  .top-shade{position:absolute;left:0;top:0;width:2400px;height:520px;z-index:5;pointer-events:none;
+    background:linear-gradient(to bottom,
+      rgba(2,12,17,.90) 0px, rgba(2,12,17,.72) 150px, rgba(2,12,17,.46) 262px,
+      rgba(2,12,17,.18) 368px, rgba(2,12,17,0) 520px)}
+  .fg{position:absolute;inset:0;z-index:6;pointer-events:none}
+  .fg.q{background:linear-gradient(to bottom,
+      rgba(4,25,32,0) 0%, rgba(4,25,32,0) 44%, rgba(4,25,32,.18) 52%, rgba(4,25,32,.55) 60%,
+      rgba(4,25,32,.86) 67%, rgba(4,25,32,.97) 73%, #041920 80%, #041920 100%)}
+  .fg.j{background:linear-gradient(to bottom,
+      rgba(24,16,12,0) 0%, rgba(24,16,12,0) 44%, rgba(24,16,12,.20) 52%, rgba(24,16,12,.58) 60%,
+      rgba(24,16,12,.87) 67%, rgba(24,16,12,.965) 73%, #18100C 80%, #18100C 100%)}
+  /* central seam */
+  .seam{position:absolute;left:1199px;top:0;width:2px;height:1800px;z-index:9;pointer-events:none;
+    background:linear-gradient(to bottom,rgba(237,198,129,.05) 0%,rgba(237,198,129,.36) 12%,rgba(237,198,129,.34) 47%,rgba(237,198,129,.08) 68%,rgba(237,198,129,.16) 100%)}
+  .seam:before,.seam:after{content:"";position:absolute;left:50%;width:9px;height:9px;background:#e6bd7a;transform:translateX(-50%) rotate(45deg);box-shadow:0 0 18px rgba(242,204,134,.35)}
+  .seam:before{top:310px}
+  .seam:after{top:1234px;opacity:.5}
+  /* faint bottom contour ornament */
+  .contours{position:absolute;left:0;bottom:0;width:2400px;height:660px;z-index:8;overflow:hidden;pointer-events:none;opacity:.74}
+  .contours svg{position:absolute;left:0;top:0;width:2400px;height:660px;display:block}
+  /* header */
+  .meta{position:absolute;left:96px;right:96px;top:254px;height:42px;z-index:12;display:flex;justify-content:space-between;align-items:center}
+  .meta-left,.meta-right{display:flex;align-items:center;gap:18px;white-space:nowrap}
+  .meta .mark{width:23px;height:23px;flex:0 0 23px;position:relative;display:inline-block;margin-right:2px}
+  .meta .mark:before{content:"";position:absolute;inset:2px;border:1px solid rgba(237,198,129,.78);transform:rotate(45deg)}
+  .meta .mark:after{content:"";position:absolute;left:9px;top:9px;width:5px;height:5px;background:#eec988;border-radius:50%;box-shadow:0 0 11px rgba(238,200,138,.5)}
+  .meta .zh{font-family:var(--heiti);font-weight:600;font-size:27px;letter-spacing:5px;color:rgba(255,247,232,.95)}
+  .meta .latin{font-family:var(--sans);font-weight:500;font-size:22px;letter-spacing:4.6px;color:rgba(245,225,190,.78);text-transform:uppercase}
+  .meta .slash{color:rgba(237,198,129,.62);font-size:24px;font-weight:400;margin:0 2px}
+  .meta-right .accent{color:var(--gold);font-family:var(--serif);font-weight:700;font-size:28px;letter-spacing:6px}
+  .meta-right .latin{font-size:20px;color:rgba(255,244,225,.67);letter-spacing:4px}
+  .meta-rule{position:absolute;left:96px;width:2208px;top:309px;height:1px;z-index:11;background:linear-gradient(90deg,rgba(237,198,129,.34),rgba(237,198,129,.13) 32%,rgba(237,198,129,.12) 68%,rgba(237,198,129,.30))}
+  /* main series title */
+  .hero{position:absolute;left:0;width:2400px;top:958px;text-align:center;z-index:15}
+  .hero-zh{display:inline-block;position:relative;font-family:var(--serif);font-weight:900;font-size:214px;line-height:1.08;letter-spacing:17px;padding-left:17px;
+    background:linear-gradient(180deg,#fffdf3 3%,#fff3d5 31%,#f7d8a1 65%,#e1ae67 98%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 12px 20px rgba(0,0,0,.58)) drop-shadow(0 2px 1px rgba(0,0,0,.55));}
+  .hero-en{margin-top:4px;font-family:var(--sans);font-weight:600;font-size:27px;line-height:1.1;letter-spacing:13px;padding-left:13px;color:rgba(251,228,187,.97);text-shadow:0 4px 12px rgba(0,0,0,.65)}
+  .hero .seal{position:absolute;top:19px;left:calc(50% + 482px);writing-mode:vertical-rl;text-orientation:upright;
+    width:61px;height:113px;padding-top:11px;background:linear-gradient(160deg,#c44b36 0%,#a33527 58%,#83271e 100%);
+    color:#f9e9ce;font-family:var(--serif);font-weight:900;font-size:42px;line-height:1.03;letter-spacing:3px;text-align:center;
+    border-radius:5px;box-shadow:inset 0 0 0 2px rgba(252,224,186,.46),inset 0 0 0 4px rgba(108,24,16,.25),0 9px 22px rgba(0,0,0,.42);
+    filter:none;-webkit-background-clip:border-box;background-clip:border-box}
+  /* bottom film information */
+  .films{position:absolute;left:0;top:1288px;width:2400px;height:278px;z-index:16}
+  .film{position:absolute;top:0;width:800px}
+  .film.left{left:92px;text-align:left}
+  .film.right{right:92px;text-align:right}
+  .film-meta{height:42px;display:flex;align-items:center;gap:17px;white-space:nowrap}
+  .film.right .film-meta{justify-content:flex-end}
+  .film-meta .num{font-family:var(--sans);font-weight:700;font-size:35px;line-height:1;letter-spacing:1.5px;color:var(--gold)}
+  .film-meta .rule{display:inline-block;width:39px;height:1px;background:linear-gradient(90deg,rgba(237,198,129,.2),rgba(237,198,129,.8))}
+  .film.right .film-meta .rule{background:linear-gradient(90deg,rgba(237,198,129,.8),rgba(237,198,129,.2))}
+  .film-meta .place{font-family:var(--heiti);font-weight:600;font-size:29px;letter-spacing:4px;color:rgba(255,246,229,.95)}
+  .film-meta .place-en{font-family:var(--sans);font-weight:500;font-size:21px;letter-spacing:4.3px;color:rgba(240,213,171,.76);margin-left:1px}
+  .title-row{height:160px;display:flex;align-items:center;gap:17px;margin-top:3px}
+  .film.right .title-row{flex-direction:row-reverse;justify-content:flex-start}
+  .film-title{font-family:var(--serif);font-weight:900;font-size:143px;line-height:1.12;letter-spacing:6px;white-space:nowrap;
+    -webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 9px 15px rgba(0,0,0,.46))}
+  .film.left .film-title{padding-left:1px;background-image:linear-gradient(180deg,#fffaf0 0%,#ffedcd 40%,#efc696 100%)}
+  .film.right .film-title{padding-right:3px;background-image:linear-gradient(180deg,#fffaf0 0%,#ffedcd 36%,#e8bb70 100%)}
+  .film-en{font-family:var(--sans);font-weight:600;font-size:25px;line-height:1.25;letter-spacing:7.4px;color:rgba(240,208,154,.94);white-space:nowrap;margin-top:1px;text-shadow:0 2px 6px rgba(0,0,0,.35)}
+  .film.left .hero-line{width:100%;height:1px;margin-top:10px;background:linear-gradient(90deg,rgba(237,198,129,.46),rgba(237,198,129,0))}
+  .film.right .hero-line{width:100%;height:1px;margin-top:10px;background:linear-gradient(270deg,rgba(237,198,129,.46),rgba(237,198,129,0))}
+  .seal.small{writing-mode:vertical-rl;text-orientation:upright;width:57px;height:109px;padding-top:9px;flex:0 0 57px;
+    background:linear-gradient(160deg,#bf4935 0%,#9e3325 58%,#80251d 100%);color:#fae9cf;
+    font-family:var(--serif);font-weight:900;font-size:39px;line-height:1.04;letter-spacing:2px;text-align:center;border-radius:5px;
+    box-shadow:inset 0 0 0 2px rgba(251,222,188,.42),inset 0 0 0 4px rgba(103,23,16,.22),0 8px 18px rgba(0,0,0,.38)}
+  /* middle crest */
+  .crest{position:absolute;left:815px;width:770px;top:3px;text-align:center}
+  .crest .topline{display:flex;align-items:center;justify-content:center;gap:17px;height:24px}
+  .crest .topline i{display:block;width:92px;height:1px;background:linear-gradient(90deg,transparent,rgba(237,198,129,.62))}
+  .crest .topline i:last-child{background:linear-gradient(90deg,rgba(237,198,129,.62),transparent)}
+  .crest .topline b{width:8px;height:8px;display:block;background:rgba(237,198,129,.82);transform:rotate(45deg);box-shadow:0 0 12px rgba(237,198,129,.25)}
+  .crest .line1{font-family:var(--serif);font-weight:900;font-size:72px;letter-spacing:8px;padding-left:8px;line-height:1.28;margin-top:7px;
+    background:linear-gradient(180deg,#fff6e4 10%,#efd1a0 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 4px 9px rgba(0,0,0,.35))}
+  .crest .line2{font-family:var(--serif);font-weight:700;font-size:31px;letter-spacing:7px;padding-left:7px;line-height:1.55;color:rgba(236,196,132,.96);margin-top:2px}
+  .crest .crest-en{font-family:var(--sans);font-weight:500;font-size:18px;letter-spacing:4.8px;line-height:1.6;color:rgba(246,225,190,.64);margin-top:2px}
+  .crest .orn{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:11px}
+  .crest .orn span{display:block;height:1px;width:76px;background:linear-gradient(90deg,transparent,rgba(237,198,129,.36))}
+  .crest .orn span:last-child{background:linear-gradient(90deg,rgba(237,198,129,.36),transparent)}
+  .crest .orn em{font-style:normal;font-family:var(--sans);font-size:13px;color:rgba(237,198,129,.68);letter-spacing:0;transform:translateY(-1px)}
+  /* footer outside 16:9-safe band (4:3 full view only) */
+  .footer{position:absolute;left:96px;right:96px;top:1607px;z-index:15;display:flex;justify-content:space-between;align-items:center;font-family:var(--heiti);font-size:23px;letter-spacing:3.4px;color:rgba(241,224,195,.56);white-space:nowrap}
+  .footer .fright{font-family:var(--sans);font-size:19px;letter-spacing:4.1px;color:rgba(237,198,129,.55);font-weight:500}
+  .footer .dot{display:inline-block;width:5px;height:5px;background:rgba(237,198,129,.7);border-radius:50%;margin:0 21px;vertical-align:middle;transform:translateY(-2px)}
+  .film-grain{position:absolute;inset:0;z-index:19;pointer-events:none;opacity:.35;mix-blend-mode:soft-light}
+</style>
+</head>
+<body>
+<div id="stage">
+  <!-- diptych photographs -->
+  <div class="photo q"><img src="assets/qingdao_library.png" alt="山东大学青岛校区图书馆 · 红瓦石材采光顶"></div>
+  <div class="photo j"><img src="assets/jinan_zhixin.png" alt="山东大学济南中心校区知新楼 · 钟塔"></div>
+  <div class="wash q"></div><div class="wash j"></div>
+  <div class="top-shade"></div>
+  <div class="fg q"></div><div class="fg j"></div>
+  <div class="seam"></div>
+
+  <!-- contour ornament -->
+  <div class="contours" aria-hidden="true">
+    <svg viewBox="0 0 2400 660" xmlns="http://www.w3.org/2000/svg">
+      <g fill="none" stroke="#e9bc7d" stroke-width="1.15">
+        <g opacity=".15">
+          <ellipse cx="1200" cy="347" rx="384" ry="194"/><ellipse cx="1200" cy="347" rx="470" ry="238"/><ellipse cx="1200" cy="347" rx="558" ry="284"/>
+          <ellipse cx="1200" cy="347" rx="650" ry="332"/><ellipse cx="1200" cy="347" rx="748" ry="382"/><ellipse cx="1200" cy="347" rx="852" ry="434"/>
+          <ellipse cx="1200" cy="347" rx="958" ry="488"/><ellipse cx="1200" cy="347" rx="1068" ry="544"/>
+        </g>
+        <g opacity=".10">
+          <path d="M-40 255 C150 180, 235 236, 365 285 S545 376, 644 424 S770 510, 1010 555"/>
+          <path d="M-30 302 C140 226, 236 289, 350 321 S517 410, 640 468 S769 548, 990 597"/>
+          <path d="M-30 354 C129 286, 220 333, 336 373 S492 464, 612 510 S741 586, 925 640"/>
+          <path d="M2440 255 C2250 180, 2165 236, 2035 285 S1855 376, 1756 424 S1630 510, 1390 555"/>
+          <path d="M2430 302 C2260 226, 2164 289, 2050 321 S1883 410, 1760 468 S1631 548, 1410 597"/>
+          <path d="M2430 354 C2271 286, 2180 333, 2064 373 S1908 464, 1788 510 S1659 586, 1475 640"/>
+        </g>
+        <g opacity=".075">
+          <path d="M-20 98 C200 0, 350 80, 500 120 S730 236, 936 260"/>
+          <path d="M2420 98 C2200 0, 2050 80, 1900 120 S1670 236, 1464 260"/>
+        </g>
+      </g>
+      <g fill="none" stroke="#9bdad9" stroke-width="1" opacity=".08">
+        <path d="M-30 438 C160 392, 294 459, 432 447 S659 401, 780 442"/>
+        <path d="M-30 474 C160 428, 294 495, 432 483 S659 437, 780 478"/>
+        <path d="M-30 510 C160 464, 294 531, 432 519 S659 473, 780 514"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- top metadata -->
+  <div class="meta">
+    <div class="meta-left">
+      <i class="mark"></i><span class="zh">山东大学</span><span class="slash">/</span><span class="latin">SHANDONG UNIVERSITY</span>
+    </div>
+    <div class="meta-right"><i class="mark"></i><span class="latin">CAMPUS FILMS · 2026</span></div>
+  </div>
+  <div class="meta-rule"></div>
+
+  <!-- main title -->
+  <div class="hero">
+    <div class="hero-zh">山海之间</div>
+    <div class="hero-en">BETWEEN MOUNTAIN AND SEA</div>
+    <div class="seal">山海</div>
+  </div>
+
+  <!-- two film titles + crest -->
+  <div class="films">
+    <div class="film left">
+      <div class="film-meta"><span class="num">01</span><span class="rule"></span><span class="place">青岛校区</span><span class="place-en">QINGDAO CAMPUS</span></div>
+      <div class="title-row"><div class="film-title">向海而书</div><div class="seal small">青岛</div></div>
+      <div class="film-en">A CAMPUS BY THE SEA</div>
+      <div class="hero-line"></div>
+    </div>
+    <div class="crest">
+      <div class="topline"><i></i><b></b><i></i></div>
+      <div class="line1">青岛 × 济南</div>
+      <div class="line2">一校两城 · 山海相望</div>
+      <div class="crest-en">ONE UNIVERSITY · TWO CITIES</div>
+      <div class="orn"><span></span><em>◆</em><span></span></div>
+    </div>
+    <div class="film right">
+      <div class="film-meta"><span class="num">02</span><span class="rule"></span><span class="place">济南中心校区</span><span class="place-en">JINAN CENTRAL CAMPUS</span></div>
+      <div class="title-row"><div class="film-title">钟鸣泉城</div><div class="seal small">济南</div></div>
+      <div class="film-en">THE BELL OF JINAN</div>
+      <div class="hero-line"></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div>山东大学<span class="dot"></span>青岛校区 × 济南中心校区<span class="dot"></span>原创校园数字孪生电影</div>
+    <div class="fright">A CAMPUS FILM SERIES / SHANDONG UNIVERSITY / 2026</div>
+  </div>
+</div>
+</body>
+</html>
